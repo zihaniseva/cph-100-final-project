@@ -1,0 +1,41 @@
+method,structure,error_type,n,errors,error_rate_%
+gemini,age_and_death,someone else's / negated (wrongly listed),159,0,0.0
+gemini,contrast,patient's own (missed),93,1,1.1
+gemini,contrast,someone else's / negated (wrongly listed),93,0,0.0
+gemini,fh_trigger_phrase,patient's own (missed),57,0,0.0
+gemini,fh_trigger_phrase,someone else's / negated (wrongly listed),90,0,0.0
+gemini,informant,patient's own (missed),41,4,9.8
+gemini,informant,someone else's / negated (wrongly listed),36,0,0.0
+gemini,long_distance,patient's own (missed),51,0,0.0
+gemini,long_distance,someone else's / negated (wrongly listed),52,0,0.0
+gemini,multi_relative_negation,patient's own (missed),56,0,0.0
+gemini,multi_relative_negation,someone else's / negated (wrongly listed),156,0,0.0
+gemini,narrative,patient's own (missed),164,0,0.0
+gemini,negation_scope,someone else's / negated (wrongly listed),133,0,0.0
+gemini,non_blood_relative,patient's own (missed),76,1,1.3
+gemini,non_blood_relative,someone else's / negated (wrongly listed),74,0,0.0
+gemini,patient_subject_family_history,someone else's / negated (wrongly listed),88,0,0.0
+gemini,pronoun_coreference,patient's own (missed),49,0,0.0
+gemini,pronoun_coreference,someone else's / negated (wrongly listed),55,0,0.0
+gemini,section_fragment,patient's own (missed),215,4,1.9
+gemini,section_fragment,someone else's / negated (wrongly listed),100,0,0.0
+keyword,age_and_death,someone else's / negated (wrongly listed),159,0,0.0
+keyword,contrast,patient's own (missed),93,45,48.4
+keyword,contrast,someone else's / negated (wrongly listed),93,0,0.0
+keyword,fh_trigger_phrase,patient's own (missed),57,0,0.0
+keyword,fh_trigger_phrase,someone else's / negated (wrongly listed),90,0,0.0
+keyword,informant,patient's own (missed),41,41,100.0
+keyword,informant,someone else's / negated (wrongly listed),36,0,0.0
+keyword,long_distance,patient's own (missed),51,51,100.0
+keyword,long_distance,someone else's / negated (wrongly listed),52,0,0.0
+keyword,multi_relative_negation,patient's own (missed),56,0,0.0
+keyword,multi_relative_negation,someone else's / negated (wrongly listed),156,0,0.0
+keyword,narrative,patient's own (missed),164,0,0.0
+keyword,negation_scope,someone else's / negated (wrongly listed),133,0,0.0
+keyword,non_blood_relative,patient's own (missed),76,76,100.0
+keyword,non_blood_relative,someone else's / negated (wrongly listed),74,0,0.0
+keyword,patient_subject_family_history,someone else's / negated (wrongly listed),88,0,0.0
+keyword,pronoun_coreference,patient's own (missed),49,0,0.0
+keyword,pronoun_coreference,someone else's / negated (wrongly listed),55,55,100.0
+keyword,section_fragment,patient's own (missed),215,0,0.0
+keyword,section_fragment,someone else's / negated (wrongly listed),100,0,0.0

@@ -1,5 +1,5 @@
 """
-Synthetic dataset generator for the CPHC100 experiencer-probing project.
+Synthetic dataset generator for the CPH 100 experiencer project.
 
 Each row is one (text, target condition) pair labeled PATIENT or OTHER, meaning
 "who experiences the target condition". Sentences are organized into sentence

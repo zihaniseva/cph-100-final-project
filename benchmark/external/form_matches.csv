@@ -1,0 +1,391 @@
+where,form,ID,section,match
+note,narrative,7,FAM/SOCHX,maternal great-grandfather had bone cancer
+note,narrative,59,FAM/SOCHX,maternal aunts with asthma
+note,narrative,145,FAM/SOCHX,"Mother with breast CA, MA with ""bone cancer"
+note,narrative,1,FAM/SOCHX,mom with an ear infection
+note,narrative,92,FAM/SOCHX,Father had tremors following a stroke
+note,narrative,106,FAM/SOCHX,paternal uncle had colon cancer
+note,narrative,112,GENHX,her dad had diabetes and she has a brother who has diabetes
+note,narrative,127,FAM/SOCHX,Father had a Coronary
+note,narrative,9,FAM/SOCHX,His brothers had prostate cancer
+note,narrative,54,FAM/SOCHX,cousins had breast cancer
+note,narrative,99,FAM/SOCHX,his father had liver cancer
+note,narrative,230,FAM/SOCHX,Her father had prostate cancer
+note,narrative,327,FAM/SOCHX,Maternal cousin with lupus
+note,narrative,349,FAM/SOCHX,her paternal grandmother had breast cancer
+note,narrative,366,FAM/SOCHX,His brother had prostate cancer
+note,narrative,389,FAM/SOCHX,sister with breast carcinoma
+note,narrative,394,FAM/SOCHX,her uncles was diagnosed with leukemia
+note,narrative,446,FAM/SOCHX,stepdaughter with seizures
+note,narrative,480,FAM/SOCHX,sister with diabetes
+note,narrative,544,FAM/SOCHX,His father has history of coronary
+note,narrative,552,FAM/SOCHX,Mother with diabetes and hypertension
+note,narrative,578,FAM/SOCHX,Father with HTN and h/o stroke
+note,narrative,592,FAM/SOCHX,Father also had a prior history of lung cancer
+note,narrative,613,FAM/SOCHX,sister with diabetes
+note,narrative,661,FAM/SOCHX,father had liver cancer
+note,narrative,675,FAM/SOCHX,Her brother had prostate cancer
+note,narrative,692,FAM/SOCHX,His maternal grandmother had pancreatic cancer
+note,narrative,735,FAM/SOCHX,His aunt has a history of type II diabetes
+note,narrative,766,FAM/SOCHX,Paternal grandmother has diabetes and hypertension
+note,narrative,817,FAM/SOCHX,Mother with history of coronary
+note,narrative,840,FAM/SOCHX,Her sister had breast cancer
+note,narrative,864,FAM/SOCHX,mother had diabetes
+note,narrative,957,FAM/SOCHX,Her father has type I diabetes and heart disease
+note,narrative,958,FAM/SOCHX,brother with asthma
+note,narrative,978,FAM/SOCHX,his father had a history of heart disease
+note,narrative,983,FAM/SOCHX,Her father was diagnosed with congestive heart failure
+note,narrative,1092,FAM/SOCHX,mom with some nonconvulsive seizure
+note,narrative,1118,FAM/SOCHX,His father had colon cancer
+note,narrative,1170,FAM/SOCHX,half-brothers has asthma
+note,narrative,61,ALLERGY,Her mother had oral cancer
+note,age_and_death,4,FAM/SOCHX,Mother died of stroke
+note,age_and_death,7,FAM/SOCHX,paternal grandfather died of colon cancer
+note,age_and_death,149,FAM/SOCHX,Mother died of a stroke
+note,age_and_death,174,FAM/SOCHX,mother died from gastric cancer
+note,age_and_death,185,FAM/SOCHX,Mother died in her 80s from congestive heart failure
+note,age_and_death,103,FAM/SOCHX,Father died of an MI at age 67 with COPD
+note,age_and_death,106,FAM/SOCHX,Father died at 48 of colon cancer and questionable pancreatic cancer
+note,age_and_death,8,FAM/SOCHX,mother died of complications from heart disease
+note,age_and_death,76,FAM/SOCHX,"father died of an MI at 65, mother died of a stroke"
+note,age_and_death,171,FAM/SOCHX,Mother died of cancer
+note,age_and_death,298,FAM/SOCHX,"Mother (CAD, died MI"
+note,age_and_death,351,FAM/SOCHX,father died at the age of 80 from prostate cancer
+note,age_and_death,394,FAM/SOCHX,"mother passing away at the age of 38 from heart problems and alcoholism, dad passed away at the age of 75 from leukemia"
+note,age_and_death,456,FAM/SOCHX,Father died of an MI
+note,age_and_death,480,FAM/SOCHX,mother died in her 70s from complications of congestive heart failure
+note,age_and_death,536,FAM/SOCHX,"father died of mesothelioma, mother died of Hodgkin lymphoma"
+note,age_and_death,553,FAM/SOCHX,father died with heart disease in his 60s and her mother died of colon cancer
+note,age_and_death,592,FAM/SOCHX,Mother died from postoperative infection
+note,age_and_death,613,FAM/SOCHX,father died from breast cancer
+note,age_and_death,629,FAM/SOCHX,brother died at age 72 with heart failure
+note,age_and_death,654,FAM/SOCHX,mother died of a stroke
+note,age_and_death,675,FAM/SOCHX,Mother died at age 79 of a stroke
+note,age_and_death,699,FAM/SOCHX,Father died of MI
+note,age_and_death,760,FAM/SOCHX,Mother died of MI
+note,age_and_death,772,FAM/SOCHX,"Father died, MI"
+note,age_and_death,838,FAM/SOCHX,brother died of an MI
+note,age_and_death,925,FAM/SOCHX,Father died age 89 of stroke
+note,age_and_death,934,FAM/SOCHX,Father died age 59 of valvular heart disease
+note,age_and_death,945,FAM/SOCHX,father died from leukemia
+note,age_and_death,958,FAM/SOCHX,Mother died from congestive heart failure
+note,age_and_death,1049,FAM/SOCHX,Father died of an MI
+note,age_and_death,1052,FAM/SOCHX,father died of coronary
+note,age_and_death,1118,FAM/SOCHX,mother died of a stroke
+note,age_and_death,1161,FAM/SOCHX,Maternal Grandfather died of an MI
+note,age_and_death,1170,FAM/SOCHX,Mother died age 42 of unknown type cancer
+note,age_and_death,32,FAM/SOCHX,father died of colon and thyroid cancer
+note,age_and_death,34,FAM/SOCHX,Mother died at the age of 59 due to stomach cancer
+note,age_and_death,38,FAM/SOCHX,"Brother died at age 92 of old age, 2 brothers died in their 70s of Parkinson"
+note,age_and_death,56,FAM/SOCHX,mother died three to four years ago from lung cancer
+note,fh_trigger_phrase,112,GENHX,family history of colon cancer
+note,fh_trigger_phrase,186,FAM/SOCHX,family history of hypertension and stroke
+note,fh_trigger_phrase,292,FAM/SOCHX,Family history is remarkable for a remote history of cancer
+note,fh_trigger_phrase,326,FAM/SOCHX,family history of anxiety
+note,fh_trigger_phrase,434,FAM/SOCHX,"family history of lung disease, thromboembolism, pulmonary embolism, stroke, or heart disease"
+note,fh_trigger_phrase,473,FAM/SOCHX,"Family medical history is significant for diabetes, heart disease, hypertension, thyroid problems, sarcoidosis, and possible multiple sclerosis and depression"
+note,fh_trigger_phrase,475,FAM/SOCHX,family history of breast cancer
+note,fh_trigger_phrase,613,FAM/SOCHX,family history of diabetes
+note,fh_trigger_phrase,675,FAM/SOCHX,family history of heart disease or diabetes
+note,fh_trigger_phrase,724,FAM/SOCHX,family history of arthritis
+note,fh_trigger_phrase,851,FAM/SOCHX,family history of diabetes and hypertension
+note,fh_trigger_phrase,905,FAM/SOCHX,family history of migraine and diabetes
+note,fh_trigger_phrase,933,FAM/SOCHX,Family history is positive for asthma and diabetes
+note,fh_trigger_phrase,983,FAM/SOCHX,family history of hypertension
+note,fh_trigger_phrase,1185,FAM/SOCHX,Family history is positive for colon cancer
+note,fh_trigger_phrase,29,FAM/SOCHX,"Family history is remarkable for heart disease, cerebrovascular disease, diabetes, and hypertension"
+note,patient_subject_family_history,157,GENHX,patient has a family history
+note,patient_subject_family_history,475,FAM/SOCHX,She has no family history
+note,patient_subject_family_history,613,FAM/SOCHX,He has a strong family history
+note,negation_scope,92,FAM/SOCHX,"No history of depression, suicide, or Huntington's disease in family"
+note,negation_scope,162,FAM/SOCHX,"no history of dementing illness, stroke, HTN, DM, or other neurological disease in her family"
+note,negation_scope,434,FAM/SOCHX,no family history
+note,negation_scope,475,FAM/SOCHX,no family history
+note,negation_scope,512,FAM/SOCHX,no history of solid tumor or hematologic malignancies in his family
+note,negation_scope,675,FAM/SOCHX,No family history
+note,negation_scope,735,FAM/SOCHX,no family history
+note,negation_scope,820,FAM/SOCHX,No family history
+note,negation_scope,851,FAM/SOCHX,no family history
+note,negation_scope,1171,FAM/SOCHX,No significant family history
+note,section_fragment,25,FAM/SOCHX,arthritis in his grandmother
+note,section_fragment,199,FAM/SOCHX,hypertension in her father
+note,section_fragment,9,FAM/SOCHX,diabetes in his brother
+note,section_fragment,99,FAM/SOCHX,Heart disease in the patient's mother
+note,section_fragment,298,FAM/SOCHX,Aunt (stroke
+note,section_fragment,544,FAM/SOCHX,heart disease in his father
+note,section_fragment,713,GENHX,alcohol (mom
+note,section_fragment,1092,FAM/SOCHX,seizures in maternal great grandmother
+note,non_blood_relative,742,GENHX,husband has been diagnosed with high blood cholesterol
+note,relative_then_pronoun (added),480,FAM/SOCHX,sister with diabetes. He has one daughter with hypercholesterol
+note,relative_then_pronoun (added),613,FAM/SOCHX,father died from breast cancer. He also had diabetes
+note,relative_then_pronoun (added),957,FAM/SOCHX,father has type I diabetes and heart disease. She has a brother who had heart attack
+note,relative_then_pronoun (added),978,FAM/SOCHX,father had a history of heart disease and passed away at the age of 75. He has one sister with diabetes and thought his mom might have had diabetes
+dialogue,narrative,7,FAM/SOCHX,My great grandfather had bone cancer
+dialogue,narrative,25,FAM/SOCHX,my grandma had arthritis
+dialogue,narrative,30,FAM/SOCHX,my dad also has arthritis
+dialogue,narrative,100,GENHX,My son has an upper respiratory infection
+dialogue,narrative,145,FAM/SOCHX,my mother had metastatic breast cancer
+dialogue,narrative,174,FAM/SOCHX,My sister had Alzheimer
+dialogue,narrative,92,FAM/SOCHX,My father had a stroke
+dialogue,narrative,199,FAM/SOCHX,My dad has high blood pressure
+dialogue,narrative,8,FAM/SOCHX,my mother had complication from her heart disease
+dialogue,narrative,9,FAM/SOCHX,my brother has a prostate cancer
+dialogue,narrative,54,FAM/SOCHX,my cousins had breast cancer
+dialogue,narrative,66,FAM/SOCHX,My dad has lupus
+dialogue,narrative,99,FAM/SOCHX,my sister has ovarian cancer
+dialogue,narrative,230,FAM/SOCHX,my dad had prostate cancer
+dialogue,narrative,298,FAM/SOCHX,My father had some sort of cancer
+dialogue,narrative,320,FAM/SOCHX,my maternal grandfather had a stroke
+dialogue,narrative,347,FAM/SOCHX,My dad had Alzheimer
+dialogue,narrative,366,FAM/SOCHX,My brother had prostate cancer
+dialogue,narrative,375,FAM/SOCHX,My dad has high blood pressure
+dialogue,narrative,389,FAM/SOCHX,My dad had stomach cancer
+dialogue,narrative,418,FAM/SOCHX,my uncle has dementia
+dialogue,narrative,446,FAM/SOCHX,her maternal grandma suffers from high blood pressure and diabetes
+dialogue,narrative,478,FAM/SOCHX,my mom suffered with a stroke
+dialogue,narrative,544,FAM/SOCHX,My father has dementia
+dialogue,narrative,552,FAM/SOCHX,My mom has high blood pressure
+dialogue,narrative,567,FAM/SOCHX,my father had a special kind of tumor
+dialogue,narrative,578,FAM/SOCHX,My dad has high blood pressure
+dialogue,narrative,592,FAM/SOCHX,My mother had breast cancer
+dialogue,narrative,613,FAM/SOCHX,My father had diabetes
+dialogue,narrative,626,PASTMEDICALHX,My father has a history of depression and anxiety
+dialogue,narrative,661,FAM/SOCHX,my father had liver cancer
+dialogue,narrative,692,FAM/SOCHX,my dad had prostate cancer
+dialogue,narrative,724,FAM/SOCHX,my mom has arthritis
+dialogue,narrative,760,FAM/SOCHX,my brother had both heart disorder and prostate cancer
+dialogue,narrative,772,FAM/SOCHX,My dad had a heart attack
+dialogue,narrative,801,FAM/SOCHX,"My mother has high blood pressure, and she had a stroke"
+dialogue,narrative,817,FAM/SOCHX,My mother has coronary
+dialogue,narrative,840,FAM/SOCHX,my sister had breast cancer
+dialogue,narrative,936,FAM/SOCHX,My mother had cancer
+dialogue,narrative,945,FAM/SOCHX,my sisters has breast cancer
+dialogue,narrative,957,FAM/SOCHX,my brother had a heart attack
+dialogue,narrative,978,FAM/SOCHX,My dad had heart disease
+dialogue,narrative,1118,FAM/SOCHX,My dad had colon cancer
+dialogue,narrative,1149,FAM/SOCHX,my grandma has diabetes
+dialogue,narrative,1161,FAM/SOCHX,my maternal grandma had some heart disease
+dialogue,narrative,1170,FAM/SOCHX,my half brother's has asthma
+dialogue,narrative,1185,FAM/SOCHX,my brother had colon cancer
+dialogue,narrative,34,FAM/SOCHX,my mom had stomach cancer
+dialogue,narrative,56,FAM/SOCHX,My brother has asthma
+dialogue,narrative,61,ALLERGY,my mother had mouth cancer
+dialogue,narrative,66,ALLERGY,my mom has some type of cancer
+dialogue,age_and_death,4,FAM/SOCHX,my mom died of stroke
+dialogue,age_and_death,149,FAM/SOCHX,my mom died of a stroke
+dialogue,age_and_death,174,FAM/SOCHX,My mother died from cancer
+dialogue,age_and_death,185,FAM/SOCHX,My father died from lung cancer
+dialogue,age_and_death,106,FAM/SOCHX,My dad died of colon cancer
+dialogue,age_and_death,113,FAM/SOCHX,my father died of a brain tumor
+dialogue,age_and_death,76,FAM/SOCHX,my dad died of heart attack when he was sixty five and my mom died of stroke
+dialogue,age_and_death,171,FAM/SOCHX,my mother passed away due to cancer
+dialogue,age_and_death,298,FAM/SOCHX,"my mom, who died of a heart attack"
+dialogue,age_and_death,351,FAM/SOCHX,"my dad died from prostate cancer, and my mom died as well, she was an alcoholic"
+dialogue,age_and_death,394,FAM/SOCHX,My dad passed away at seventy five from leukemia and my mom fell victim to heart problems and alcoholism
+dialogue,age_and_death,456,FAM/SOCHX,My father died from heart attack
+dialogue,age_and_death,473,FAM/SOCHX,My dad died due to complications of his diabetes
+dialogue,age_and_death,480,FAM/SOCHX,My mom died of a heart attack
+dialogue,age_and_death,536,FAM/SOCHX,my father died of a cancer called mesothelioma and my mother died of Hodgkin's Lymphoma
+dialogue,age_and_death,553,FAM/SOCHX,my mother died of colon cancer
+dialogue,age_and_death,592,FAM/SOCHX,My mother also passed but not from an illness but from an infection
+dialogue,age_and_death,654,FAM/SOCHX,My mom died of a stroke
+dialogue,age_and_death,661,FAM/SOCHX,my mother passed away due to heart attack in her late sixties and my father had liver cancer
+dialogue,age_and_death,675,FAM/SOCHX,My mom passed away due to stroke
+dialogue,age_and_death,699,FAM/SOCHX,My mom passed from a heart attack
+dialogue,age_and_death,760,FAM/SOCHX,my mother died of heart attack
+dialogue,age_and_death,838,FAM/SOCHX,My brother died of heart attack
+dialogue,age_and_death,925,FAM/SOCHX,My dad died of a stroke
+dialogue,age_and_death,934,FAM/SOCHX,My dad passed away from a heart attack
+dialogue,age_and_death,945,FAM/SOCHX,my father passed away from leukemia
+dialogue,age_and_death,983,FAM/SOCHX,My mom died quite young at the age of fifty due to heart attack and my father was detected with heart failure
+dialogue,age_and_death,1049,FAM/SOCHX,my father died of a heart attack
+dialogue,age_and_death,1052,FAM/SOCHX,my dad passed away due heart disease
+dialogue,age_and_death,1118,FAM/SOCHX,My mom passed away when she was in her nineties from a stroke
+dialogue,age_and_death,1161,FAM/SOCHX,My mom on the other hand died at the age of sixty two of many kinds of heart disease
+dialogue,age_and_death,32,FAM/SOCHX,my brothers died from stomach cancer
+dialogue,fh_trigger_phrase,4,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,7,FAM/SOCHX,family history of diabetes
+dialogue,fh_trigger_phrase,30,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,73,ROS,in your family
+dialogue,fh_trigger_phrase,82,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,98,GENHX,"family history of heart disease, diabetes or hypertension"
+dialogue,fh_trigger_phrase,100,GENHX,in the family
+dialogue,fh_trigger_phrase,111,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,114,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,123,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,137,CC,run in your family
+dialogue,fh_trigger_phrase,143,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,145,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,149,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,153,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,157,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,167,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,181,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,45,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,79,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,92,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,106,FAM/SOCHX,run in the family
+dialogue,fh_trigger_phrase,112,GENHX,in my family
+dialogue,fh_trigger_phrase,113,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,127,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,128,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,150,OTHER_HISTORY,in your family
+dialogue,fh_trigger_phrase,169,IMMUNIZATIONS,in your family
+dialogue,fh_trigger_phrase,171,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,186,FAM/SOCHX,family history of anxiety
+dialogue,fh_trigger_phrase,189,FAM/SOCHX,family history of arthritis
+dialogue,fh_trigger_phrase,191,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,9,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,21,OTHER_HISTORY,in your family
+dialogue,fh_trigger_phrase,29,FAM/SOCHX,runs in your family
+dialogue,fh_trigger_phrase,42,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,45,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,47,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,54,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,56,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,66,FAM/SOCHX,runs in the family
+dialogue,fh_trigger_phrase,77,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,80,FAM/SOCHX,family history of cancer
+dialogue,fh_trigger_phrase,86,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,94,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,99,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,101,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,107,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,143,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,149,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,162,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,177,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,218,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,225,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,230,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,236,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,256,FAM/SOCHX,in my family
+dialogue,fh_trigger_phrase,269,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,290,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,291,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,292,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,310,GYNHX,family history of breast cancer
+dialogue,fh_trigger_phrase,320,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,327,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,339,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,349,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,359,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,366,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,389,FAM/SOCHX,"family history of uterine, ovarian or colon cancer"
+dialogue,fh_trigger_phrase,394,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,405,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,418,FAM/SOCHX,family history of cancer
+dialogue,fh_trigger_phrase,432,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,434,FAM/SOCHX,"family history of lung disease, thromboembolism, pulmonary embolism, stroke, or heart disease"
+dialogue,fh_trigger_phrase,436,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,446,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,450,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,456,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,464,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,475,FAM/SOCHX,family history of breast cancer
+dialogue,fh_trigger_phrase,478,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,480,FAM/SOCHX,in my family
+dialogue,fh_trigger_phrase,485,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,488,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,489,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,491,GENHX,In the family
+dialogue,fh_trigger_phrase,510,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,512,FAM/SOCHX,family history of cancer
+dialogue,fh_trigger_phrase,524,FAM/SOCHX,runs in your family
+dialogue,fh_trigger_phrase,530,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,536,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,537,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,544,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,553,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,567,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,578,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,613,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,629,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,647,FAM/SOCHX,"family history of neurological disorders, such as multiple sclerosis, Parkinson's or dementia"
+dialogue,fh_trigger_phrase,654,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,675,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,681,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,689,GENHX,in your family
+dialogue,fh_trigger_phrase,692,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,713,GENHX,in the family
+dialogue,fh_trigger_phrase,717,FAM/SOCHX,in my family
+dialogue,fh_trigger_phrase,719,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,728,GENHX,family history of coronary heart disease
+dialogue,fh_trigger_phrase,729,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,735,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,772,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,800,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,802,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,816,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,817,FAM/SOCHX,family history of heart disease
+dialogue,fh_trigger_phrase,820,FAM/SOCHX,run in the family
+dialogue,fh_trigger_phrase,838,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,846,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,851,FAM/SOCHX,"family history of nervous system disorder or disease such as multiple sclerosis, Alzheimer's disease, Parkinson's disease, epilepsy, or stroke"
+dialogue,fh_trigger_phrase,864,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,865,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,868,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,905,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,957,FAM/SOCHX,run in the family
+dialogue,fh_trigger_phrase,970,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,983,FAM/SOCHX,runs in my family
+dialogue,fh_trigger_phrase,987,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,998,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,1034,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,1039,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,1049,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,1052,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,1062,FAM/SOCHX,"family history of any medical conditions, such as diabetes or heart disease"
+dialogue,fh_trigger_phrase,1100,FAM/SOCHX,run in the family
+dialogue,fh_trigger_phrase,1102,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,1116,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,1118,FAM/SOCHX,"family history of any neurological disorders like, M S, Alzheimer's, Parkinson's or epilepsy"
+dialogue,fh_trigger_phrase,1127,FAM/SOCHX,in the family
+dialogue,fh_trigger_phrase,1135,FAM/SOCHX,family history of arthritis
+dialogue,fh_trigger_phrase,1154,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,1156,FAM/SOCHX,run in my family
+dialogue,fh_trigger_phrase,1168,FAM/SOCHX,runs in the family
+dialogue,fh_trigger_phrase,1170,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,1171,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,1173,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,29,FAM/SOCHX,runs in your family
+dialogue,fh_trigger_phrase,31,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,34,FAM/SOCHX,in your family
+dialogue,fh_trigger_phrase,61,ALLERGY,family history of cancer
+dialogue,fh_trigger_phrase,66,ALLERGY,run in your family
+dialogue,fh_trigger_phrase,76,FAM/SOCHX,run in the family
+dialogue,fh_trigger_phrase,77,FAM/SOCHX,run in your family
+dialogue,fh_trigger_phrase,85,FAM/SOCHX,in your family
+dialogue,patient_subject_family_history,181,FAM/SOCHX,you have a strong family history
+dialogue,patient_subject_family_history,92,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,148,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,189,FAM/SOCHX,you have a family history
+dialogue,patient_subject_family_history,80,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,200,FAM/SOCHX,you have a family history
+dialogue,patient_subject_family_history,345,FAM/SOCHX,you have family history
+dialogue,patient_subject_family_history,434,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,475,FAM/SOCHX,you have a family history
+dialogue,patient_subject_family_history,512,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,647,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,724,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,728,GENHX,you have a family history
+dialogue,patient_subject_family_history,817,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,838,FAM/SOCHX,you have any related family history
+dialogue,patient_subject_family_history,851,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,983,FAM/SOCHX,I have a long family history
+dialogue,patient_subject_family_history,1062,FAM/SOCHX,you have a family history
+dialogue,patient_subject_family_history,1118,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,1135,FAM/SOCHX,you have any family history
+dialogue,patient_subject_family_history,61,ALLERGY,you have any family history
+dialogue,non_blood_relative,541,GENHX,My husband has been hauling a lot more corn this season and it seems to be making my allergies
+dialogue,non_blood_relative,742,GENHX,My husband has high cholesterol
+dialogue,informant,268,GENHX,"My husband says it's bad the week before I start my period, but I think it gets better a day after I start"
+dialogue,informant,379,GENHX,My husband noticed that I have been walking funny
+dialogue,informant,418,FAM/SOCHX,my mom told me that someone had cervical cancer
+dialogue,informant,685,GENHX,my mother said that I had to have surgery after she gave birth to me
+dialogue,pronoun_coreference,149,FAM/SOCHX,dad had some heart issues. He also had high blood pressure
+dialogue,pronoun_coreference,347,FAM/SOCHX,"aunt, his sister helped me get everything set up for him. She had a stroke"
+dialogue,pronoun_coreference,456,FAM/SOCHX,mother? Patient: She had the second type of diabetes
+dialogue,pronoun_coreference,613,FAM/SOCHX,sister. She has diabetes
+dialogue,pronoun_coreference,925,FAM/SOCHX,brother lasted until he was seventy four. He had coronary
+dialogue,pronoun_coreference,32,FAM/SOCHX,dad died a few years back. He had color cancer and thyroid cancer

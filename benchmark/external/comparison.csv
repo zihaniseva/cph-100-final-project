@@ -1,0 +1,23 @@
+section,measure,ours,mts_sample,mts_pool
+FAM/SOCHX,sections,150,20,191
+FAM/SOCHX,median words,36.0,26.5,23
+FAM/SOCHX,mean sentences,4.5,3.4,3.2
+FAM/SOCHX,mean words per sentence,7.9,9.1,9.1
+FAM/SOCHX,condition words per 100 words,12.5,3.1,4.1
+FAM/SOCHX,family words per 100 words,9.4,7.2,7.4
+FAM/SOCHX,% sections using Mr/Ms/Mrs,51%,0%,1%
+FAM/SOCHX,% sections with he/she,51%,50%,42%
+FAM/SOCHX,% sentences naming both a relative and a condition,74%,19%,23%
+FAM/SOCHX,% sentences with no condition word,1%,76%,72%
+FAM/SOCHX,top family words,"partner 77, aunt 45, grandfather 44, uncle 43, grandmother 43, wife 41","mother 10, father 10, son 3, sister 3, brother 3, husband 3","father 77, mother 67, brother 47, children 41, sister 29, wife 18"
+GENHX,sections,150,10,46
+GENHX,median words,27.0,111.0,107.5
+GENHX,mean sentences,3.2,8.3,7.8
+GENHX,mean words per sentence,8.8,13.0,13.2
+GENHX,condition words per 100 words,8.9,1.6,1.7
+GENHX,family words per 100 words,6.8,1.5,1.8
+GENHX,% sections using Mr/Ms/Mrs,75%,0%,0%
+GENHX,% sections with he/she,77%,80%,89%
+GENHX,% sentences naming both a relative and a condition,38%,1%,4%
+GENHX,% sentences with no condition word,22%,82%,81%
+GENHX,top family words,"aunt 43, grandfather 40, grandmother 35, brother 33, son 29, uncle 25","parent 6, husband 2, grandfather 2, mother 2, father 1, aunt 1","mother 25, mom 13, parent 12, sister 7, father 4, husband 4"

@@ -1,59 +1,59 @@
 id,text,natural (Y/N),reason if N
-6070,"Ms. Chen has gout, and her cousin has diabetes.",,
-4199,"Mr. Brown has COPD, but his aunt has no history of chronic kidney disease.",,
-9398,"Her grandfather has anemia, but Ms. Okafor has no history of Huntington's disease.",,
-9489,The patient's partner has asthma.,,
-7001,No family history of a seizure disorder; Mr. Kim has Crohn's disease.,,
-5775,"Ms. Garcia has breast cancer, and her maternal grandmother has Crohn's disease.",,
-9896,"Ms. Chen has hypertension, and her maternal grandmother has multiple sclerosis.",,
-1869,Mr. Patel came in today with his daughter. He has celiac disease.,,
-2211,Mr. Kim denies any family history of migraines.,,
-6157,The pt has epilepsy; family history is negative.,,
-2221,Her grandmother died at age 67 of complications of COPD.,,
-11301,Mr. Patel came in today with his maternal aunt. She has anxiety.,,
-50,The patient was diagnosed with multiple sclerosis at age 42; her paternal uncle died at 80 of hepatitis C.,,
-6910,Ms. Nguyen's partner has diabetes.,,
-2320,"Mr. Patel denies lung cancer, but his son has COPD.",,
-3100,"His aunt, who was seen at several clinics over the past year, has a seizure disorder.",,
-3941,"Ms. Okafor has celiac disease, but her paternal uncle has no history of epilepsy.",,
-5994,Her partner reports that the pt has high cholesterol.,,
-6476,His brother died at age 35 of complications of pancreatitis.,,
-4565,Mrs. Lopez was diagnosed with COPD at age 38; her father died at 61 of pancreatitis.,,
-10467,"Mr. Novak has bipolar disorder, and his mother has arthritis.",,
-4678,Mr. Haddad came in today with his mother. He has breast cancer.,,
-389,"Mr. Patel has epilepsy, and his mother has schizophrenia.",,
-4344,"Ms. Nguyen has anemia, and her brother has tuberculosis.",,
-2073,His wife reports that Mr. Kim has migraines.,,
-10884,No family history of congestive heart failure; Mr. Haddad has bipolar disorder.,,
-3243,"Mr. Patel has tuberculosis, but his cousin has no history of coronary artery disease.",,
-4810,"Ms. Okafor, who was brought in today by her half-brother, has breast cancer.",,
-2349,Ms. Nguyen came in today with her uncle. He has melanoma.,,
-2312,Mr. Patel came in today with his mother. He has Crohn's disease.,,
-6974,"The patient has pancreatitis, but his mother has no history of schizophrenia.",,
-6662,"Mr. Haddad, who lives with his wife, has anxiety.",,
-4669,"The patient, who lives with his partner, has bipolar disorder.",,
-1298,No family history of arthritis; the patient has schizophrenia.,,
-3721,"His maternal aunt, who was seen at several clinics over the past year, has Crohn's disease.",,
-7441,No family history of arthritis; the pt has glaucoma.,,
-10795,"Her grandfather has hypertension, but the patient has no history of bipolar disorder.",,
-7584,"The patient has osteoporosis, and his sister has schizophrenia.",,
-9469,"Her aunt, who was seen at several clinics over the past year, has atrial fibrillation.",,
-10810,His uncle died at age 50 of complications of Huntington's disease.,,
-1143,Ms. Garcia's husband has breast cancer.,,
-3419,"Mr. Patel has pancreatitis, but his grandfather has no history of breast cancer.",,
-6380,The pt denies any family history of hepatitis C.,,
-512,"His son, who was seen at several clinics over the past year, has epilepsy.",,
-7842,Ms. Nguyen was diagnosed with melanoma at age 46.,,
-486,Mrs. Lopez came in today with her paternal uncle. She has psoriasis.,,
-1695,Her maternal aunt was diagnosed with multiple sclerosis at age 42.,,
-2851,Mr. Haddad came in today with his aunt. He has lupus.,,
-4407,"The patient has hypertension, and his brother has congestive heart failure.",,
-780,Mr. Novak's partner has lupus.,,
-2959,"Ms. Chen, who was brought in today by her maternal aunt, has Parkinson's disease.",,
-8254,"His grandmother has epilepsy, but the patient has no history of sleep apnea.",,
-1560,Ms. Nguyen came in today with her paternal uncle. She has hepatitis C.,,
-6171,"Her grandfather, who was seen at several clinics over the past year, has celiac disease.",,
-232,Mr. Brown was diagnosed with Parkinson's disease at age 39; his brother died at 58 of COPD.,,
-3158,"Ms. Nguyen denies melanoma, but her cousin has high cholesterol.",,
-6421,"The pt, who was brought in today by her cousin, has migraines.",,
-8810,Mr. Brown was diagnosed with COPD at age 35; his maternal grandmother died at 41 of congestive heart failure.,,
+6070,"Ms. Chen has gout, and her cousin has diabetes.",Y,
+4199,"Mr. Brown has COPD, but his aunt has no history of chronic kidney disease.",N,There’s no direct connection between Mr. Brown having COPD and his aunt having history of chronic kidney disease. The “but” seems weird as a connection here. 
+9398,"Her grandfather has anemia, but Ms. Okafor has no history of Huntington's disease.",N,There’s no direct connection between Ms. Okafor having history of Huntington’s disease and her grandfather having anemia. The “but” seems weird as a connection here. 
+9489,The patient's partner has asthma.,Y,
+7001,No family history of a seizure disorder; Mr. Kim has Crohn's disease.,Y,
+5775,"Ms. Garcia has breast cancer, and her maternal grandmother has Crohn's disease.",N,There is no proven direct link between Crohn's disease and breast cancer
+9896,"Ms. Chen has hypertension, and her maternal grandmother has multiple sclerosis.",Y,
+1869,Mr. Patel came in today with his daughter. He has celiac disease.,Y,
+2211,Mr. Kim denies any family history of migraines.,Y,
+6157,The pt has epilepsy; family history is negative.,Y,
+2221,Her grandmother died at age 67 of complications of COPD.,Y,
+11301,Mr. Patel came in today with his maternal aunt. She has anxiety.,Y,
+50,The patient was diagnosed with multiple sclerosis at age 42; her paternal uncle died at 80 of hepatitis C.,Y,
+6910,Ms. Nguyen's partner has diabetes.,N,The patient’s partner is not genetically related to the patient. Usually this is not a piece of necessary information for physician diagnosis 
+2320,"Mr. Patel denies lung cancer, but his son has COPD.",N,The patient's son having COPD does not add new information to validating/undermining the patient’s denial of lung cancer
+3100,"His aunt, who was seen at several clinics over the past year, has a seizure disorder.",Y,
+3941,"Ms. Okafor has celiac disease, but her paternal uncle has no history of epilepsy.",N,The patient's uncle having no history of epilepsy does not add new information to validating/undermining the patient having celiac disease
+5994,Her partner reports that the pt has high cholesterol.,Y,
+6476,His brother died at age 35 of complications of pancreatitis.,Y,
+4565,Mrs. Lopez was diagnosed with COPD at age 38; her father died at 61 of pancreatitis.,Y,
+10467,"Mr. Novak has bipolar disorder, and his mother has arthritis.",N,Bipolar is far related to arthritis
+4678,Mr. Haddad came in today with his mother. He has breast cancer.,Y,
+389,"Mr. Patel has epilepsy, and his mother has schizophrenia.",Y,
+4344,"Ms. Nguyen has anemia, and her brother has tuberculosis.",N,Tuberculosis is far related to anemia
+2073,His wife reports that Mr. Kim has migraines.,Y,
+10884,No family history of congestive heart failure; Mr. Haddad has bipolar disorder.,N,Family history of congestive heart failure is not necessary information for diagnosis of bipolar disorder
+3243,"Mr. Patel has tuberculosis, but his cousin has no history of coronary artery disease.",N,A history of coronary artery disease is not necessary information for the diagnosis of tuberculosis
+4810,"Ms. Okafor, who was brought in today by her half-brother, has breast cancer.",Y,
+2349,Ms. Nguyen came in today with her uncle. He has melanoma.,Y,
+2312,Mr. Patel came in today with his mother. He has Crohn's disease.,Y,
+6974,"The patient has pancreatitis, but his mother has no history of schizophrenia.",N,The patient's mother having no history of schizophrenia is not necessary information that could change the fact that the patient has pancreatitis
+6662,"Mr. Haddad, who lives with his wife, has anxiety.",Y,
+4669,"The patient, who lives with his partner, has bipolar disorder.",Y,
+1298,No family history of arthritis; the patient has schizophrenia.,N,Family history of arthritis is not necessary information for diagnosis of schizophrenia
+3721,"His maternal aunt, who was seen at several clinics over the past year, has Crohn's disease.",Y,
+7441,No family history of arthritis; the pt has glaucoma.,N,Family history of arthritis is not necessary information for diagnosis of glaucoma
+10795,"Her grandfather has hypertension, but the patient has no history of bipolar disorder.",N,This sentence placed the patient’s grandfather as the center of discussion here; also the two conditions mentioned are not necessary to each other
+7584,"The patient has osteoporosis, and his sister has schizophrenia.",N,His sister’s diagnosis is realistically not mentioned. These two conditions are also not closely related to be worth noted
+9469,"Her aunt, who was seen at several clinics over the past year, has atrial fibrillation.",Y,
+10810,His uncle died at age 50 of complications of Huntington's disease.,Y,
+1143,Ms. Garcia's husband has breast cancer.,N,Her husband having breast cancer is not necessary information
+3419,"Mr. Patel has pancreatitis, but his grandfather has no history of breast cancer.",N,The patient's grandfather having no history of breast cancer is not necessary information that could change the fact that the patient has pancreatitis
+6380,The pt denies any family history of hepatitis C.,Y,
+512,"His son, who was seen at several clinics over the past year, has epilepsy.",Y,
+7842,Ms. Nguyen was diagnosed with melanoma at age 46.,Y,
+486,Mrs. Lopez came in today with her paternal uncle. She has psoriasis.,Y,
+1695,Her maternal aunt was diagnosed with multiple sclerosis at age 42.,Y,
+2851,Mr. Haddad came in today with his aunt. He has lupus.,Y,
+4407,"The patient has hypertension, and his brother has congestive heart failure.",Y,
+780,Mr. Novak's partner has lupus.,N,Usually partner’s diagnosis is not mentioned deliberately
+2959,"Ms. Chen, who was brought in today by her maternal aunt, has Parkinson's disease.",Y,
+8254,"His grandmother has epilepsy, but the patient has no history of sleep apnea.",N,This sentence placed the patient’s grandmother as the center of discussion here; also the two conditions mentioned are not necessary to each other
+1560,Ms. Nguyen came in today with her paternal uncle. She has hepatitis C.,Y,
+6171,"Her grandfather, who was seen at several clinics over the past year, has celiac disease.",Y,
+232,Mr. Brown was diagnosed with Parkinson's disease at age 39; his brother died at 58 of COPD.,N,His brother’s condition is not worth noted here
+3158,"Ms. Nguyen denies melanoma, but her cousin has high cholesterol.",N,"Her cousin having high cholesterol is not worth noted here, and the two conditions are far related"
+6421,"The pt, who was brought in today by her cousin, has migraines.",Y,
+8810,Mr. Brown was diagnosed with COPD at age 35; his maternal grandmother died at 41 of congestive heart failure.,Y,

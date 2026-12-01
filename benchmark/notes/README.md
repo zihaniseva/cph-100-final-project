@@ -1,6 +1,6 @@
 # Note-level evaluation
 
-The sentence-level test is saturated: both Gemini models scored 100% on all 600 sentences. This second evaluation asks the same underlying question in a form closer to real use. The model gets a whole note and must **list the patient's own conditions**.
+The sentence-level test is saturated: both Gemini models scored 100% on all 600 sentences (Flash finished Nov 30, after these notes were run; 50 were done before). This second evaluation asks the same underlying question in a form closer to real use. The model gets a whole note and must **list the patient's own conditions**.
 
 ## The notes
 

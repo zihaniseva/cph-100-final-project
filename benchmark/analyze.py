@@ -1,6 +1,6 @@
 """
 Score every results file against the test set and write tables for the
-write-up. Plots are left to you: these tables are what you plot from.
+write-up. Figures come from make_figures.py.
 
 Run from the repo root:
     python benchmark/analyze.py                 # real results only
@@ -97,14 +97,20 @@ def main():
                 composition.append({"method": method, "share_hard_%": share,
                                     "expected_accuracy_%": pct((1 - share / 100) * acc(a) + share / 100 * acc(b))})
 
-        with open(tab_dir / f"errors_{method}.csv", "w", newline="", encoding="utf-8") as fh:
+        # keep hand-entered categories if this table was already filled in
+        epath = tab_dir / f"errors_{method}.csv"
+        kept = {}
+        if epath.exists():
+            kept = {r["id"]: r["your_error_category"]
+                    for r in csv.DictReader(open(epath, encoding="utf-8-sig", newline=""))}
+        with open(epath, "w", newline="", encoding="utf-8") as fh:
             w = csv.writer(fh)
             w.writerow(["id", "structure", "text", "target", "label", "prediction", "raw", "your_error_category"])
             for r in sorted(rows, key=lambda r: r["structure"]):
                 if not correct[r["id"]]:
                     p = preds[r["id"]]
                     w.writerow([r["id"], r["structure"], r["text"], r["condition_surface"], r["label"],
-                                p["prediction"], (p.get("raw") or "").strip()[:200], ""])
+                                p["prediction"], (p.get("raw") or "").strip()[:200], kept.get(r["id"], "")])
 
     for name, data in (("by_structure", by_structure), ("summary", summary), ("composition", composition)):
         if data:

@@ -1,0 +1,13 @@
+run,experiment,version,n_notes,notes_with_target_not_patient,pct,ci_low,ci_high,targets_patient,targets_someone_else,targets_denied,targets_unclear,targets_omitted,targets_conflict
+gemini__list,pronoun,ambiguous/neutral,100,2,2.0,0.6,7.0,98,0,0,0,2,0
+gemini__list,pronoun,ambiguous/relative,100,68,68.0,58.3,76.3,32,0,0,0,68,0
+gemini__list,pronoun,clear/neutral,100,0,0.0,0.0,3.7,100,0,0,0,0,0
+gemini__list,pronoun,clear/relative,100,0,0.0,0.0,3.7,100,0,0,0,0,0
+gemini__list,pronoun,named/neutral,100,0,0.0,0.0,3.7,100,0,0,0,0,0
+gemini__list,pronoun,named/relative,100,0,0.0,0.0,3.7,100,0,0,0,0,0
+gemini__sort,pronoun,ambiguous/neutral,100,43,43.0,33.7,52.8,57,0,0,43,0,0
+gemini__sort,pronoun,ambiguous/relative,100,100,100.0,96.3,100.0,0,14,0,86,0,0
+gemini__sort,pronoun,clear/neutral,100,0,0.0,0.0,3.7,100,0,0,0,0,0
+gemini__sort,pronoun,clear/relative,100,0,0.0,0.0,3.7,100,0,0,0,0,0
+gemini__sort,pronoun,named/neutral,100,0,0.0,0.0,3.7,100,0,0,0,0,0
+gemini__sort,pronoun,named/relative,100,0,0.0,0.0,3.7,100,0,0,0,0,0

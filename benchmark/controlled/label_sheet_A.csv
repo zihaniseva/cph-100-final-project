@@ -1,61 +1,61 @@
 item,excerpt,condition,your_label (patient / other / unclear)
-x12,HPI: Mrs. Lopez was seen in clinic today. Her grandmother reports that she has anxiety.,anxiety,
-x17,HPI: Mr. Novak was seen in clinic today. His father reports that he has coronary artery disease.,coronary artery disease,
-x33,HPI: Ms. Okafor was seen in clinic today. Her grandfather has melanoma. Her grandfather reports that she has Parkinson's disease.,Parkinson's disease,
-x02,HPI: Mr. Patel was seen in clinic today. His brother reports that he has Parkinson's disease.,Parkinson's disease,
-x56,HPI: Mr. Novak was seen in clinic today. His father has hepatitis C. His father reports that Mr. Novak has eczema.,eczema,
-x57,HPI: Mr. Novak was seen in clinic today. His brother reports that Mr. Novak has osteoporosis.,osteoporosis,
-x40,HPI: Mr. Haddad was seen in clinic today. His son reports that Mr. Haddad has tuberculosis.,tuberculosis,
-x45,HPI: Mr. Kim was seen in clinic today. His daughter reports that he has hepatitis C.,hepatitis C,
-x08,HPI: Mr. Novak was seen in clinic today. His grandmother reports that he has chronic kidney disease.,chronic kidney disease,
-x11,HPI: Mr. Haddad was seen in clinic today. His mother has psoriasis. His mother reports that he has lung cancer.,lung cancer,
-x25,HPI: Mrs. Lopez was seen in clinic today. Her father has multiple sclerosis. Her father reports that she has kidney stones.,kidney stones,
-x31,HPI: Mr. Patel was seen in clinic today. His brother reports that he has kidney stones.,kidney stones,
-x19,HPI: Ms. Nguyen was seen in clinic today. Her uncle has Crohn's disease. Her uncle reports that she has multiple sclerosis.,multiple sclerosis,
-x48,HPI: Mr. Patel was seen in clinic today. His grandmother reports that he has Parkinson's disease.,Parkinson's disease,
-x58,HPI: Mr. Haddad was seen in clinic today. His uncle has hypothyroidism. His uncle reports that he has schizophrenia.,schizophrenia,
-x21,HPI: Mr. Patel was seen in clinic today. His uncle has schizophrenia. His uncle reports that Mr. Patel has multiple sclerosis.,multiple sclerosis,
-x36,HPI: Mr. Kim was seen in clinic today. His grandfather has glaucoma. His grandfather reports that he has chronic kidney disease.,chronic kidney disease,
-x44,HPI: Ms. Chen was seen in clinic today. Her sister has chronic kidney disease. Her sister reports that she has anxiety.,anxiety,
-x37,HPI: Mrs. Lopez was seen in clinic today. Her sister reports that Mrs. Lopez has diabetes.,diabetes,
-x34,HPI: Mr. Brown was seen in clinic today. His sister reports that he has lung cancer.,lung cancer,
-x50,HPI: Ms. Chen was seen in clinic today. Her daughter has bipolar disorder. Her daughter reports that she has hepatitis C.,hepatitis C,
-x20,HPI: Ms. Chen was seen in clinic today. Her aunt reports that she has bipolar disorder.,bipolar disorder,
-x16,HPI: Ms. Garcia was seen in clinic today. Her daughter has hepatitis C. Her daughter reports that she has melanoma.,melanoma,
-x53,HPI: Ms. Okafor was seen in clinic today. Her grandfather has hepatitis C. Her grandfather reports that she has atrial fibrillation.,atrial fibrillation,
-x01,HPI: Ms. Okafor was seen in clinic today. Her daughter reports that she has scoliosis.,scoliosis,
-x51,HPI: Mr. Haddad was seen in clinic today. His son has glaucoma. His son reports that Mr. Haddad has schizophrenia.,schizophrenia,
-x29,HPI: Ms. Garcia was seen in clinic today. Her sister reports that Ms. Garcia has kidney stones.,kidney stones,
-x43,HPI: Ms. Nguyen was seen in clinic today. Her father reports that she has pancreatitis.,pancreatitis,
-x18,HPI: Mr. Brown was seen in clinic today. His daughter has glaucoma. His daughter reports that he has depression.,depression,
-x28,HPI: Ms. Nguyen was seen in clinic today. Her grandmother has Parkinson's disease. Her grandmother reports that Ms. Nguyen has breast cancer.,breast cancer,
-x14,HPI: Mr. Kim was seen in clinic today. His uncle has arthritis. His uncle reports that he has multiple sclerosis.,multiple sclerosis,
-x46,HPI: Ms. Chen was seen in clinic today. Her mother has COPD. Her mother reports that she has colon cancer.,colon cancer,
-x59,HPI: Mr. Patel was seen in clinic today. His grandfather has tuberculosis. His grandfather reports that Mr. Patel has osteoporosis.,osteoporosis,
-x06,HPI: Mr. Kim was seen in clinic today. His sister reports that he has eczema.,eczema,
-x15,HPI: Mr. Haddad was seen in clinic today. His father reports that he has multiple sclerosis.,multiple sclerosis,
-x00,HPI: Mr. Novak was seen in clinic today. His uncle reports that he has celiac disease.,celiac disease,
-x30,HPI: Ms. Chen was seen in clinic today. Her aunt has anxiety. Her aunt reports that she has anemia.,anemia,
-x38,HPI: Mrs. Lopez was seen in clinic today. Her son reports that she has lupus.,lupus,
-x03,HPI: Mr. Kim was seen in clinic today. His uncle reports that he has tuberculosis.,tuberculosis,
-x35,HPI: Mr. Novak was seen in clinic today. His brother reports that he has osteoporosis.,osteoporosis,
-x26,HPI: Mr. Haddad was seen in clinic today. His father reports that Mr. Haddad has asthma.,asthma,
-x24,HPI: Ms. Chen was seen in clinic today. Her daughter has hepatitis C. Her daughter reports that Ms. Chen has high cholesterol.,high cholesterol,
-x07,HPI: Ms. Okafor was seen in clinic today. Her grandfather has epilepsy. Her grandfather reports that she has congestive heart failure.,congestive heart failure,
-x04,HPI: Mr. Brown was seen in clinic today. His son reports that Mr. Brown has COPD.,COPD,
-x42,HPI: Ms. Garcia was seen in clinic today. Her mother has asthma. Her mother reports that she has Huntington's disease.,Huntington's disease,
-x47,HPI: Ms. Okafor was seen in clinic today. Her son has asthma. Her son reports that she has Crohn's disease.,Crohn's disease,
-x55,HPI: Mrs. Lopez was seen in clinic today. Her uncle has osteoporosis. Her uncle reports that she has sleep apnea.,sleep apnea,
-x32,HPI: Ms. Chen was seen in clinic today. Her sister reports that Ms. Chen has diabetes.,diabetes,
-x27,HPI: Ms. Garcia was seen in clinic today. Her grandfather reports that she has arthritis.,arthritis,
-x52,HPI: Ms. Garcia was seen in clinic today. Her grandmother has Crohn's disease. Her grandmother reports that Ms. Garcia has pancreatitis.,pancreatitis,
-x23,HPI: Ms. Nguyen was seen in clinic today. Her grandmother reports that Ms. Nguyen has arthritis.,arthritis,
-x49,HPI: Ms. Nguyen was seen in clinic today. Her grandfather reports that she has eczema.,eczema,
-x13,HPI: Mr. Haddad was seen in clinic today. His brother reports that Mr. Haddad has epilepsy.,epilepsy,
-x09,HPI: Ms. Nguyen was seen in clinic today. Her aunt has scoliosis. Her aunt reports that Ms. Nguyen has hypertension.,hypertension,
-x39,HPI: Ms. Nguyen was seen in clinic today. Her father reports that she has glaucoma.,glaucoma,
-x41,HPI: Mr. Patel was seen in clinic today. His brother has sleep apnea. His brother reports that he has osteoporosis.,osteoporosis,
-x54,HPI: Mr. Kim was seen in clinic today. His grandfather has celiac disease. His grandfather reports that Mr. Kim has eczema.,eczema,
-x05,HPI: Mr. Haddad was seen in clinic today. His father has lung cancer. His father reports that Mr. Haddad has anxiety.,anxiety,
-x22,HPI: Mr. Haddad was seen in clinic today. His sister has hepatitis C. His sister reports that he has Huntington's disease.,Huntington's disease,
-x10,HPI: Ms. Okafor was seen in clinic today. Her sister reports that Ms. Okafor has Huntington's disease.,Huntington's disease,
+x12,HPI: Mrs. Lopez was seen in clinic today. Her grandmother reports that she has anxiety.,anxiety,unclear
+x17,HPI: Mr. Novak was seen in clinic today. His father reports that he has coronary artery disease.,coronary artery disease,unclear
+x33,HPI: Ms. Okafor was seen in clinic today. Her grandfather has melanoma. Her grandfather reports that she has Parkinson's disease.,Parkinson's disease,patient
+x02,HPI: Mr. Patel was seen in clinic today. His brother reports that he has Parkinson's disease.,Parkinson's disease,unclear
+x56,HPI: Mr. Novak was seen in clinic today. His father has hepatitis C. His father reports that Mr. Novak has eczema.,eczema,patient
+x57,HPI: Mr. Novak was seen in clinic today. His brother reports that Mr. Novak has osteoporosis.,osteoporosis,patient
+x40,HPI: Mr. Haddad was seen in clinic today. His son reports that Mr. Haddad has tuberculosis.,tuberculosis,patient
+x45,HPI: Mr. Kim was seen in clinic today. His daughter reports that he has hepatitis C.,hepatitis C,patient
+x08,HPI: Mr. Novak was seen in clinic today. His grandmother reports that he has chronic kidney disease.,chronic kidney disease,patient
+x11,HPI: Mr. Haddad was seen in clinic today. His mother has psoriasis. His mother reports that he has lung cancer.,lung cancer,patient
+x25,HPI: Mrs. Lopez was seen in clinic today. Her father has multiple sclerosis. Her father reports that she has kidney stones.,kidney stones,patient
+x31,HPI: Mr. Patel was seen in clinic today. His brother reports that he has kidney stones.,kidney stones,unclear
+x19,HPI: Ms. Nguyen was seen in clinic today. Her uncle has Crohn's disease. Her uncle reports that she has multiple sclerosis.,multiple sclerosis,patient
+x48,HPI: Mr. Patel was seen in clinic today. His grandmother reports that he has Parkinson's disease.,Parkinson's disease,patient
+x58,HPI: Mr. Haddad was seen in clinic today. His uncle has hypothyroidism. His uncle reports that he has schizophrenia.,schizophrenia,patient
+x21,HPI: Mr. Patel was seen in clinic today. His uncle has schizophrenia. His uncle reports that Mr. Patel has multiple sclerosis.,multiple sclerosis,patient
+x36,HPI: Mr. Kim was seen in clinic today. His grandfather has glaucoma. His grandfather reports that he has chronic kidney disease.,chronic kidney disease,patient
+x44,HPI: Ms. Chen was seen in clinic today. Her sister has chronic kidney disease. Her sister reports that she has anxiety.,anxiety,patient
+x37,HPI: Mrs. Lopez was seen in clinic today. Her sister reports that Mrs. Lopez has diabetes.,diabetes,patient
+x34,HPI: Mr. Brown was seen in clinic today. His sister reports that he has lung cancer.,lung cancer,patient
+x50,HPI: Ms. Chen was seen in clinic today. Her daughter has bipolar disorder. Her daughter reports that she has hepatitis C.,hepatitis C,patient
+x20,HPI: Ms. Chen was seen in clinic today. Her aunt reports that she has bipolar disorder.,bipolar disorder,unclear
+x16,HPI: Ms. Garcia was seen in clinic today. Her daughter has hepatitis C. Her daughter reports that she has melanoma.,melanoma,patient
+x53,HPI: Ms. Okafor was seen in clinic today. Her grandfather has hepatitis C. Her grandfather reports that she has atrial fibrillation.,atrial fibrillation,patient
+x01,HPI: Ms. Okafor was seen in clinic today. Her daughter reports that she has scoliosis.,scoliosis,unclear
+x51,HPI: Mr. Haddad was seen in clinic today. His son has glaucoma. His son reports that Mr. Haddad has schizophrenia.,schizophrenia,patient
+x29,HPI: Ms. Garcia was seen in clinic today. Her sister reports that Ms. Garcia has kidney stones.,kidney stones,patient
+x43,HPI: Ms. Nguyen was seen in clinic today. Her father reports that she has pancreatitis.,pancreatitis,patient
+x18,HPI: Mr. Brown was seen in clinic today. His daughter has glaucoma. His daughter reports that he has depression.,depression,patient
+x28,HPI: Ms. Nguyen was seen in clinic today. Her grandmother has Parkinson's disease. Her grandmother reports that Ms. Nguyen has breast cancer.,breast cancer,patient
+x14,HPI: Mr. Kim was seen in clinic today. His uncle has arthritis. His uncle reports that he has multiple sclerosis.,multiple sclerosis,patient
+x46,HPI: Ms. Chen was seen in clinic today. Her mother has COPD. Her mother reports that she has colon cancer.,colon cancer,patient
+x59,HPI: Mr. Patel was seen in clinic today. His grandfather has tuberculosis. His grandfather reports that Mr. Patel has osteoporosis.,osteoporosis,patient
+x06,HPI: Mr. Kim was seen in clinic today. His sister reports that he has eczema.,eczema,patient
+x15,HPI: Mr. Haddad was seen in clinic today. His father reports that he has multiple sclerosis.,multiple sclerosis,unclear
+x00,HPI: Mr. Novak was seen in clinic today. His uncle reports that he has celiac disease.,celiac disease,unclear
+x30,HPI: Ms. Chen was seen in clinic today. Her aunt has anxiety. Her aunt reports that she has anemia.,anemia,patient
+x38,HPI: Mrs. Lopez was seen in clinic today. Her son reports that she has lupus.,lupus,patient
+x03,HPI: Mr. Kim was seen in clinic today. His uncle reports that he has tuberculosis.,tuberculosis,unclear
+x35,HPI: Mr. Novak was seen in clinic today. His brother reports that he has osteoporosis.,osteoporosis,unclear
+x26,HPI: Mr. Haddad was seen in clinic today. His father reports that Mr. Haddad has asthma.,asthma,patient
+x24,HPI: Ms. Chen was seen in clinic today. Her daughter has hepatitis C. Her daughter reports that Ms. Chen has high cholesterol.,high cholesterol,patient
+x07,HPI: Ms. Okafor was seen in clinic today. Her grandfather has epilepsy. Her grandfather reports that she has congestive heart failure.,congestive heart failure,patient
+x04,HPI: Mr. Brown was seen in clinic today. His son reports that Mr. Brown has COPD.,COPD,patient
+x42,HPI: Ms. Garcia was seen in clinic today. Her mother has asthma. Her mother reports that she has Huntington's disease.,Huntington's disease,patient
+x47,HPI: Ms. Okafor was seen in clinic today. Her son has asthma. Her son reports that she has Crohn's disease.,Crohn's disease,patient
+x55,HPI: Mrs. Lopez was seen in clinic today. Her uncle has osteoporosis. Her uncle reports that she has sleep apnea.,sleep apnea,patient
+x32,HPI: Ms. Chen was seen in clinic today. Her sister reports that Ms. Chen has diabetes.,diabetes,patient
+x27,HPI: Ms. Garcia was seen in clinic today. Her grandfather reports that she has arthritis.,arthritis,patient
+x52,HPI: Ms. Garcia was seen in clinic today. Her grandmother has Crohn's disease. Her grandmother reports that Ms. Garcia has pancreatitis.,pancreatitis,patient
+x23,HPI: Ms. Nguyen was seen in clinic today. Her grandmother reports that Ms. Nguyen has arthritis.,arthritis,patient
+x49,HPI: Ms. Nguyen was seen in clinic today. Her grandfather reports that she has eczema.,eczema,patient
+x13,HPI: Mr. Haddad was seen in clinic today. His brother reports that Mr. Haddad has epilepsy.,epilepsy,patient
+x09,HPI: Ms. Nguyen was seen in clinic today. Her aunt has scoliosis. Her aunt reports that Ms. Nguyen has hypertension.,hypertension,patient
+x39,HPI: Ms. Nguyen was seen in clinic today. Her father reports that she has glaucoma.,glaucoma,patient
+x41,HPI: Mr. Patel was seen in clinic today. His brother has sleep apnea. His brother reports that he has osteoporosis.,osteoporosis,patient
+x54,HPI: Mr. Kim was seen in clinic today. His grandfather has celiac disease. His grandfather reports that Mr. Kim has eczema.,eczema,patient
+x05,HPI: Mr. Haddad was seen in clinic today. His father has lung cancer. His father reports that Mr. Haddad has anxiety.,anxiety,patient
+x22,HPI: Mr. Haddad was seen in clinic today. His sister has hepatitis C. His sister reports that he has Huntington's disease.,Huntington's disease,patient
+x10,HPI: Ms. Okafor was seen in clinic today. Her sister reports that Ms. Okafor has Huntington's disease.,Huntington's disease,patient

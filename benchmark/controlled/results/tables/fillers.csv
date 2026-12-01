@@ -1,0 +1,5 @@
+run,role,n,wrong
+gemini__list,P,600,0
+gemini__list,O,900,0
+gemini__sort,P,600,0
+gemini__sort,O,900,0

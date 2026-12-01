@@ -144,7 +144,14 @@ def main():
         for (s, kind), n in sorted(s_n.items()):
             by_struct.append({"method": method, "structure": s, "error_type": kind,
                               "n": n, "errors": s_err[(s, kind)], "error_rate_%": pct(s_err[(s, kind)], n)})
-        with open(tab / f"errors_{method}.csv", "w", newline="", encoding="utf-8") as fh:
+        # keep hand-entered categories if this table was already filled in
+        epath = tab / f"errors_{method}.csv"
+        if epath.exists():
+            kept = {(r["note_id"], r["sentence"], r["condition"]): r["your_error_category"]
+                    for r in csv.DictReader(open(epath, encoding="utf-8-sig", newline=""))}
+            for e in errors:
+                e[7] = kept.get((e[0], e[6], e[5]), "")
+        with open(epath, "w", newline="", encoding="utf-8") as fh:
             w = csv.writer(fh)
             w.writerow(["note_id", "error", "true_role", "structure", "section", "condition", "sentence",
                         "your_error_category"])

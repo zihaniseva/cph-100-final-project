@@ -1,11 +1,11 @@
 note_id,error,true_role,structure,section,condition,sentence,your_error_category
-n009,missed,patient has,contrast,PMH,asthma,"His brother has depression, and Mr. Kim has asthma.",
-n041,missed,patient has,informant,HPI,melanoma,His cousin reports that he has had melanoma for several weeks.,
-n091,missed,patient has,informant,HPI,Huntington's disease,Her maternal aunt reports that she has had Huntington's disease for several weeks.,
-n107,missed,patient has,informant,HPI,psoriasis,His paternal grandfather reports that he has had psoriasis for several weeks.,
-n131,missed,patient has,informant,HPI,atrial fibrillation,His grandfather reports that he has had atrial fibrillation for several weeks.,
-n041,missed,patient has,non_blood_relative,SOCIAL HISTORY,diabetes,His partner reports that he has diabetes.,
-n030,missed,patient has,section_fragment,PMH,pancreatitis,"PMH: pancreatitis, atrial fibrillation.",
-n030,missed,patient has,section_fragment,PMH,atrial fibrillation,"PMH: pancreatitis, atrial fibrillation.",
-n096,missed,patient has,section_fragment,PMH,osteoporosis,"PMH: osteoporosis, arthritis.",
-n096,missed,patient has,section_fragment,PMH,arthritis,"PMH: osteoporosis, arthritis.",
+n009,missed,patient has,contrast,PMH,asthma,"His brother has depression, and Mr. Kim has asthma.",Unnecessary information
+n041,missed,patient has,informant,HPI,melanoma,His cousin reports that he has had melanoma for several weeks.,Ambiguous pronouns
+n091,missed,patient has,informant,HPI,Huntington's disease,Her maternal aunt reports that she has had Huntington's disease for several weeks.,Ambiguous pronouns
+n107,missed,patient has,informant,HPI,psoriasis,His paternal grandfather reports that he has had psoriasis for several weeks.,Ambiguous pronouns
+n131,missed,patient has,informant,HPI,atrial fibrillation,His grandfather reports that he has had atrial fibrillation for several weeks.,Ambiguous pronouns
+n041,missed,patient has,non_blood_relative,SOCIAL HISTORY,diabetes,His partner reports that he has diabetes.,Ambiguous pronouns
+n030,missed,patient has,section_fragment,PMH,pancreatitis,"PMH: pancreatitis, atrial fibrillation.",Abbreviatied expression
+n030,missed,patient has,section_fragment,PMH,atrial fibrillation,"PMH: pancreatitis, atrial fibrillation.",Abbreviatied expression
+n096,missed,patient has,section_fragment,PMH,osteoporosis,"PMH: osteoporosis, arthritis.",Abbreviatied expression
+n096,missed,patient has,section_fragment,PMH,arthritis,"PMH: osteoporosis, arthritis.",Abbreviatied expression

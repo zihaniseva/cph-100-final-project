@@ -1,0 +1,7 @@
+labeler,version,n,patient,other,unclear
+A,ambiguous/neutral,10,0,0,10
+A,ambiguous/relative,10,10,0,0
+A,clear/neutral,10,10,0,0
+A,clear/relative,10,10,0,0
+A,named/neutral,10,10,0,0
+A,named/relative,10,10,0,0

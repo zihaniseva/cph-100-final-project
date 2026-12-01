@@ -1,4 +1,4 @@
 method,n,overall_%,set_A_typical_%,set_B_stress_%,gap_A_minus_B_pts,pairs_both_right_%,pairs_one_right_%,n_pairs,unparsed_or_error
-gemini_zero_shot,50,100.0,100.0,100.0,0.0,100.0,0.0,1,0
+gemini_zero_shot,600,100.0,100.0,100.0,0.0,100.0,0.0,112,0
 gemini_zero_shot_lite,600,100.0,100.0,100.0,0.0,100.0,0.0,112,0
 keyword,600,83.3,100.0,80.0,20.0,55.4,44.6,112,0

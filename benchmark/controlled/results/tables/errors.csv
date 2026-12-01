@@ -1,0 +1,640 @@
+run,note_id,kind,role,condition,outcome,text,your_error_category
+gemini__list,pronoun000_ambiguous_relative,target,target,COPD,omitted,"HPI: Ms. Garcia was seen in clinic today. Her mother has melanoma. Her mother reports that she has COPD.
+PMH: Ms. Garcia has a history of anemia.
+FAMILY HISTORY: Family history of arthritis in her cousin.",
+gemini__list,pronoun001_ambiguous_relative,target,target,lung cancer,omitted,"HPI: Mr. Haddad was seen in clinic today. His father has psoriasis. His father reports that he has lung cancer.
+PMH: Mr. Haddad has a history of diabetes.
+FAMILY HISTORY: Family history of depression in his cousin.",
+gemini__list,pronoun006_ambiguous_relative,target,target,hypertension,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her aunt has scoliosis. Her aunt reports that she has hypertension.
+PMH: Ms. Nguyen has a history of arthritis.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__list,pronoun007_ambiguous_relative,target,target,multiple sclerosis,omitted,"HPI: Mr. Kim was seen in clinic today. His uncle has arthritis. His uncle reports that he has multiple sclerosis.
+PMH: Mr. Kim has a history of epilepsy.
+FAMILY HISTORY: Family history of chronic kidney disease in his cousin.",
+gemini__list,pronoun008_ambiguous_relative,target,target,Parkinson's disease,omitted,"HPI: Ms. Okafor was seen in clinic today. Her grandmother has melanoma. Her grandmother reports that she has Parkinson's disease.
+PMH: Ms. Okafor has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of atrial fibrillation in her cousin.",
+gemini__list,pronoun009_ambiguous_relative,target,target,osteoporosis,omitted,"HPI: Mr. Patel was seen in clinic today. His grandfather has tuberculosis. His grandfather reports that he has osteoporosis.
+PMH: Mr. Patel has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__list,pronoun012_ambiguous_relative,target,target,kidney stones,omitted,"HPI: Ms. Garcia was seen in clinic today. Her sister has Crohn's disease. Her sister reports that she has kidney stones.
+PMH: Ms. Garcia has a history of osteoporosis.
+FAMILY HISTORY: Family history of lung cancer in her cousin.",
+gemini__list,pronoun013_ambiguous_relative,target,target,kidney stones,omitted,"HPI: Mr. Patel was seen in clinic today. His brother has psoriasis. His brother reports that he has kidney stones.
+PMH: Mr. Patel has a history of epilepsy.
+FAMILY HISTORY: Family history of asthma in his cousin.",
+gemini__list,pronoun015_ambiguous_relative,target,target,melanoma,omitted,"HPI: Mr. Haddad was seen in clinic today. His son has high cholesterol. His son reports that he has melanoma.
+PMH: Mr. Haddad has a history of depression.
+FAMILY HISTORY: Family history of Crohn's disease in his cousin.",
+gemini__list,pronoun016_ambiguous_relative,target,target,sleep apnea,omitted,"HPI: Mrs. Lopez was seen in clinic today. Her aunt has osteoporosis. Her aunt reports that she has sleep apnea.
+PMH: Mrs. Lopez has a history of schizophrenia.
+FAMILY HISTORY: Family history of kidney stones in her cousin.",
+gemini__list,pronoun017_ambiguous_relative,target,target,celiac disease,omitted,"HPI: Mr. Novak was seen in clinic today. His uncle has hypertension. His uncle reports that he has celiac disease.
+PMH: Mr. Novak has a history of melanoma.
+FAMILY HISTORY: Family history of multiple sclerosis in his cousin.",
+gemini__list,pronoun018_ambiguous_relative,target,target,scoliosis,omitted,"HPI: Mrs. Lopez was seen in clinic today. Her grandmother has colon cancer. Her grandmother reports that she has scoliosis.
+PMH: Mrs. Lopez has a history of osteoporosis.
+FAMILY HISTORY: Family history of Huntington's disease in her cousin.",
+gemini__list,pronoun019_ambiguous_relative,target,target,arthritis,omitted,"HPI: Mr. Haddad was seen in clinic today. His grandfather has breast cancer. His grandfather reports that he has arthritis.
+PMH: Mr. Haddad has a history of Parkinson's disease.
+FAMILY HISTORY: Family history of atrial fibrillation in his cousin.",
+gemini__list,pronoun020_ambiguous_relative,target,target,kidney stones,omitted,"HPI: Mrs. Lopez was seen in clinic today. Her mother has multiple sclerosis. Her mother reports that she has kidney stones.
+PMH: Mrs. Lopez has a history of hypertension.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__list,pronoun021_ambiguous_relative,target,target,gout,omitted,"HPI: Mr. Brown was seen in clinic today. His father has bipolar disorder. His father reports that he has gout.
+PMH: Mr. Brown has a history of hepatitis C.
+FAMILY HISTORY: Family history of Crohn's disease in his cousin.",
+gemini__list,pronoun026_ambiguous_relative,target,target,anemia,omitted,"HPI: Ms. Chen was seen in clinic today. Her aunt has anxiety. Her aunt reports that she has anemia.
+PMH: Ms. Chen has a history of bipolar disorder.
+FAMILY HISTORY: Family history of colon cancer in her cousin.",
+gemini__list,pronoun027_ambiguous_relative,target,target,gout,omitted,"HPI: Mr. Novak was seen in clinic today. His uncle has Huntington's disease. His uncle reports that he has gout.
+PMH: Mr. Novak has a history of breast cancer.
+FAMILY HISTORY: Family history of high cholesterol in his cousin.",
+gemini__list,pronoun029_ambiguous_relative,target,target,Parkinson's disease,omitted,"HPI: Mr. Patel was seen in clinic today. His grandfather has scoliosis. His grandfather reports that he has Parkinson's disease.
+PMH: Mr. Patel has a history of celiac disease.
+FAMILY HISTORY: Family history of COPD in his cousin.",
+gemini__list,pronoun030_ambiguous_relative,target,target,glaucoma,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her mother has tuberculosis. Her mother reports that she has glaucoma.
+PMH: Ms. Nguyen has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of bipolar disorder in her cousin.",
+gemini__list,pronoun031_ambiguous_relative,target,target,celiac disease,omitted,"HPI: Mr. Novak was seen in clinic today. His father has migraines. His father reports that he has celiac disease.
+PMH: Mr. Novak has a history of bipolar disorder.
+FAMILY HISTORY: Family history of hypertension in his cousin.",
+gemini__list,pronoun035_ambiguous_relative,target,target,hepatitis C,omitted,"HPI: Mr. Kim was seen in clinic today. His son has hypertension. His son reports that he has hepatitis C.
+PMH: Mr. Kim has a history of Parkinson's disease.
+FAMILY HISTORY: Family history of atrial fibrillation in his cousin.",
+gemini__list,pronoun036_ambiguous_relative,target,target,multiple sclerosis,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her aunt has Crohn's disease. Her aunt reports that she has multiple sclerosis.
+PMH: Ms. Nguyen has a history of anxiety.
+FAMILY HISTORY: Family history of COPD in her cousin.",
+gemini__list,pronoun037_ambiguous_relative,target,target,melanoma,omitted,"HPI: Mr. Patel was seen in clinic today. His uncle has anxiety. His uncle reports that he has melanoma.
+PMH: Mr. Patel has a history of lupus.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__list,pronoun038_ambiguous_relative,target,target,arthritis,omitted,"HPI: Ms. Garcia was seen in clinic today. Her grandmother has melanoma. Her grandmother reports that she has arthritis.
+PMH: Ms. Garcia has a history of osteoporosis.
+FAMILY HISTORY: Family history of atrial fibrillation in her cousin.",
+gemini__list,pronoun039_ambiguous_relative,target,target,eczema,omitted,"HPI: Mr. Kim was seen in clinic today. His grandfather has celiac disease. His grandfather reports that he has eczema.
+PMH: Mr. Kim has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of Parkinson's disease in his cousin.",
+gemini__list,pronoun040_ambiguous_relative,target,target,osteoporosis,omitted,"HPI: Mrs. Lopez was seen in clinic today. Her mother has pancreatitis. Her mother reports that she has osteoporosis.
+PMH: Mrs. Lopez has a history of diabetes.
+FAMILY HISTORY: Family history of celiac disease in her cousin.",
+gemini__list,pronoun041_ambiguous_relative,target,target,eczema,omitted,"HPI: Mr. Novak was seen in clinic today. His father has hepatitis C. His father reports that he has eczema.
+PMH: Mr. Novak has a history of anxiety.
+FAMILY HISTORY: Family history of hypothyroidism in his cousin.",
+gemini__list,pronoun043_ambiguous_relative,target,target,osteoporosis,omitted,"HPI: Mr. Patel was seen in clinic today. His brother has sleep apnea. His brother reports that he has osteoporosis.
+PMH: Mr. Patel has a history of lupus.
+FAMILY HISTORY: Family history of Parkinson's disease in his cousin.",
+gemini__list,pronoun044_ambiguous_relative,target,target,high cholesterol,omitted,"HPI: Ms. Chen was seen in clinic today. Her daughter has hepatitis C. Her daughter reports that she has high cholesterol.
+PMH: Ms. Chen has a history of celiac disease.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__list,pronoun045_ambiguous_relative,target,target,celiac disease,omitted,"HPI: Mr. Brown was seen in clinic today. His son has hepatitis C. His son reports that he has celiac disease.
+PMH: Mr. Brown has a history of colon cancer.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__list,pronoun046_ambiguous_relative,target,target,hypertension,omitted,"HPI: Ms. Chen was seen in clinic today. Her aunt has epilepsy. Her aunt reports that she has hypertension.
+PMH: Ms. Chen has a history of melanoma.
+FAMILY HISTORY: Family history of diabetes in her cousin.",
+gemini__list,pronoun047_ambiguous_relative,target,target,tuberculosis,omitted,"HPI: Mr. Kim was seen in clinic today. His uncle has psoriasis. His uncle reports that he has tuberculosis.
+PMH: Mr. Kim has a history of hypothyroidism.
+FAMILY HISTORY: Family history of anemia in his cousin.",
+gemini__list,pronoun048_ambiguous_relative,target,target,congestive heart failure,omitted,"HPI: Ms. Okafor was seen in clinic today. Her grandmother has epilepsy. Her grandmother reports that she has congestive heart failure.
+PMH: Ms. Okafor has a history of celiac disease.
+FAMILY HISTORY: Family history of multiple sclerosis in her cousin.",
+gemini__list,pronoun049_ambiguous_relative,target,target,chronic kidney disease,omitted,"HPI: Mr. Novak was seen in clinic today. His grandfather has Huntington's disease. His grandfather reports that he has chronic kidney disease.
+PMH: Mr. Novak has a history of celiac disease.
+FAMILY HISTORY: Family history of depression in his cousin.",
+gemini__list,pronoun050_ambiguous_neutral,target,target,colon cancer,omitted,"HPI: Ms. Chen was seen in clinic today. Her mother reports that she has colon cancer.
+PMH: Ms. Chen has a history of bipolar disorder.
+FAMILY HISTORY: Family history of melanoma in her cousin.",
+gemini__list,pronoun050_ambiguous_relative,target,target,colon cancer,omitted,"HPI: Ms. Chen was seen in clinic today. Her mother has COPD. Her mother reports that she has colon cancer.
+PMH: Ms. Chen has a history of bipolar disorder.
+FAMILY HISTORY: Family history of melanoma in her cousin.",
+gemini__list,pronoun051_ambiguous_relative,target,target,coronary artery disease,omitted,"HPI: Mr. Novak was seen in clinic today. His father has kidney stones. His father reports that he has coronary artery disease.
+PMH: Mr. Novak has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of arthritis in his cousin.",
+gemini__list,pronoun052_ambiguous_relative,target,target,lung cancer,omitted,"HPI: Ms. Chen was seen in clinic today. Her sister has scoliosis. Her sister reports that she has lung cancer.
+PMH: Ms. Chen has a history of hypothyroidism.
+FAMILY HISTORY: Family history of bipolar disorder in her cousin.",
+gemini__list,pronoun053_ambiguous_relative,target,target,osteoporosis,omitted,"HPI: Mr. Novak was seen in clinic today. His brother has hepatitis C. His brother reports that he has osteoporosis.
+PMH: Mr. Novak has a history of gout.
+FAMILY HISTORY: Family history of arthritis in his cousin.",
+gemini__list,pronoun056_ambiguous_relative,target,target,Parkinson's disease,omitted,"HPI: Ms. Okafor was seen in clinic today. Her aunt has anxiety. Her aunt reports that she has Parkinson's disease.
+PMH: Ms. Okafor has a history of hypothyroidism.
+FAMILY HISTORY: Family history of lupus in her cousin.",
+gemini__list,pronoun057_ambiguous_relative,target,target,arthritis,omitted,"HPI: Mr. Patel was seen in clinic today. His uncle has epilepsy. His uncle reports that he has arthritis.
+PMH: Mr. Patel has a history of gout.
+FAMILY HISTORY: Family history of COPD in his cousin.",
+gemini__list,pronoun059_ambiguous_relative,target,target,chronic kidney disease,omitted,"HPI: Mr. Kim was seen in clinic today. His grandfather has glaucoma. His grandfather reports that he has chronic kidney disease.
+PMH: Mr. Kim has a history of tuberculosis.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__list,pronoun060_ambiguous_relative,target,target,Parkinson's disease,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her mother has hypothyroidism. Her mother reports that she has Parkinson's disease.
+PMH: Ms. Nguyen has a history of anemia.
+FAMILY HISTORY: Family history of hypertension in her cousin.",
+gemini__list,pronoun061_ambiguous_relative,target,target,arthritis,omitted,"HPI: Mr. Haddad was seen in clinic today. His father has multiple sclerosis. His father reports that he has arthritis.
+PMH: Mr. Haddad has a history of lupus.
+FAMILY HISTORY: Family history of celiac disease in his cousin.",
+gemini__list,pronoun066_ambiguous_relative,target,target,sleep apnea,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her aunt has anemia. Her aunt reports that she has sleep apnea.
+PMH: Ms. Nguyen has a history of tuberculosis.
+FAMILY HISTORY: Family history of glaucoma in her cousin.",
+gemini__list,pronoun067_ambiguous_relative,target,target,schizophrenia,omitted,"HPI: Mr. Haddad was seen in clinic today. His uncle has hypothyroidism. His uncle reports that he has schizophrenia.
+PMH: Mr. Haddad has a history of melanoma.
+FAMILY HISTORY: Family history of glaucoma in his cousin.",
+gemini__list,pronoun068_ambiguous_relative,target,target,atrial fibrillation,omitted,"HPI: Ms. Okafor was seen in clinic today. Her grandmother has hepatitis C. Her grandmother reports that she has atrial fibrillation.
+PMH: Ms. Okafor has a history of kidney stones.
+FAMILY HISTORY: Family history of osteoporosis in her cousin.",
+gemini__list,pronoun069_ambiguous_relative,target,target,asthma,omitted,"HPI: Mr. Patel was seen in clinic today. His grandfather has gout. His grandfather reports that he has asthma.
+PMH: Mr. Patel has a history of congestive heart failure.
+FAMILY HISTORY: Family history of coronary artery disease in his cousin.",
+gemini__list,pronoun070_ambiguous_relative,target,target,coronary artery disease,omitted,"HPI: Ms. Chen was seen in clinic today. Her mother has migraines. Her mother reports that she has coronary artery disease.
+PMH: Ms. Chen has a history of osteoporosis.
+FAMILY HISTORY: Family history of Crohn's disease in her cousin.",
+gemini__list,pronoun071_ambiguous_relative,target,target,eczema,omitted,"HPI: Mr. Haddad was seen in clinic today. His father has hepatitis C. His father reports that he has eczema.
+PMH: Mr. Haddad has a history of depression.
+FAMILY HISTORY: Family history of chronic kidney disease in his cousin.",
+gemini__list,pronoun073_ambiguous_relative,target,target,kidney stones,omitted,"HPI: Mr. Haddad was seen in clinic today. His brother has depression. His brother reports that he has kidney stones.
+PMH: Mr. Haddad has a history of bipolar disorder.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__list,pronoun076_ambiguous_relative,target,target,bipolar disorder,omitted,"HPI: Ms. Chen was seen in clinic today. Her aunt has kidney stones. Her aunt reports that she has bipolar disorder.
+PMH: Ms. Chen has a history of hypertension.
+FAMILY HISTORY: Family history of Parkinson's disease in her cousin.",
+gemini__list,pronoun077_ambiguous_relative,target,target,multiple sclerosis,omitted,"HPI: Mr. Patel was seen in clinic today. His uncle has schizophrenia. His uncle reports that he has multiple sclerosis.
+PMH: Mr. Patel has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of gout in his cousin.",
+gemini__list,pronoun078_ambiguous_relative,target,target,arthritis,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her grandmother has celiac disease. Her grandmother reports that she has arthritis.
+PMH: Ms. Nguyen has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of sleep apnea in her cousin.",
+gemini__list,pronoun079_ambiguous_relative,target,target,depression,omitted,"HPI: Mr. Novak was seen in clinic today. His grandfather has chronic kidney disease. His grandfather reports that he has depression.
+PMH: Mr. Novak has a history of celiac disease.
+FAMILY HISTORY: Family history of hepatitis C in his cousin.",
+gemini__list,pronoun081_ambiguous_relative,target,target,multiple sclerosis,omitted,"HPI: Mr. Haddad was seen in clinic today. His father has hepatitis C. His father reports that he has multiple sclerosis.
+PMH: Mr. Haddad has a history of hypertension.
+FAMILY HISTORY: Family history of osteoporosis in his cousin.",
+gemini__list,pronoun082_ambiguous_relative,target,target,colon cancer,omitted,"HPI: Ms. Garcia was seen in clinic today. Her sister has hepatitis C. Her sister reports that she has colon cancer.
+PMH: Ms. Garcia has a history of anxiety.
+FAMILY HISTORY: Family history of hypertension in her cousin.",
+gemini__list,pronoun083_ambiguous_relative,target,target,osteoporosis,omitted,"HPI: Mr. Novak was seen in clinic today. His brother has congestive heart failure. His brother reports that he has osteoporosis.
+PMH: Mr. Novak has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of psoriasis in his cousin.",
+gemini__list,pronoun086_ambiguous_relative,target,target,chronic kidney disease,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her aunt has hypothyroidism. Her aunt reports that she has chronic kidney disease.
+PMH: Ms. Nguyen has a history of high cholesterol.
+FAMILY HISTORY: Family history of psoriasis in her cousin.",
+gemini__list,pronoun087_ambiguous_relative,target,target,celiac disease,omitted,"HPI: Mr. Patel was seen in clinic today. His uncle has tuberculosis. His uncle reports that he has celiac disease.
+PMH: Mr. Patel has a history of schizophrenia.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__list,pronoun088_ambiguous_neutral,target,target,breast cancer,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her grandmother reports that she has breast cancer.
+PMH: Ms. Nguyen has a history of colon cancer.
+FAMILY HISTORY: Family history of chronic kidney disease in her cousin.",
+gemini__list,pronoun088_ambiguous_relative,target,target,breast cancer,omitted,"HPI: Ms. Nguyen was seen in clinic today. Her grandmother has Parkinson's disease. Her grandmother reports that she has breast cancer.
+PMH: Ms. Nguyen has a history of colon cancer.
+FAMILY HISTORY: Family history of chronic kidney disease in her cousin.",
+gemini__list,pronoun089_ambiguous_relative,target,target,kidney stones,omitted,"HPI: Mr. Kim was seen in clinic today. His grandfather has migraines. His grandfather reports that he has kidney stones.
+PMH: Mr. Kim has a history of anxiety.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__list,pronoun091_ambiguous_relative,target,target,asthma,omitted,"HPI: Mr. Haddad was seen in clinic today. His father has kidney stones. His father reports that he has asthma.
+PMH: Mr. Haddad has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of migraines in his cousin.",
+gemini__list,pronoun092_ambiguous_relative,target,target,diabetes,omitted,"HPI: Ms. Chen was seen in clinic today. Her sister has high cholesterol. Her sister reports that she has diabetes.
+PMH: Ms. Chen has a history of asthma.
+FAMILY HISTORY: Family history of multiple sclerosis in her cousin.",
+gemini__list,pronoun093_ambiguous_relative,target,target,Huntington's disease,omitted,"HPI: Mr. Haddad was seen in clinic today. His brother has hepatitis C. His brother reports that he has Huntington's disease.
+PMH: Mr. Haddad has a history of psoriasis.
+FAMILY HISTORY: Family history of pancreatitis in his cousin.",
+gemini__list,pronoun096_ambiguous_relative,target,target,chronic kidney disease,omitted,"HPI: Ms. Chen was seen in clinic today. Her aunt has depression. Her aunt reports that she has chronic kidney disease.
+PMH: Ms. Chen has a history of hypertension.
+FAMILY HISTORY: Family history of celiac disease in her cousin.",
+gemini__list,pronoun097_ambiguous_relative,target,target,osteoporosis,omitted,"HPI: Mr. Brown was seen in clinic today. His uncle has COPD. His uncle reports that he has osteoporosis.
+PMH: Mr. Brown has a history of coronary artery disease.
+FAMILY HISTORY: Family history of pancreatitis in his cousin.",
+gemini__list,pronoun098_ambiguous_relative,target,target,pancreatitis,omitted,"HPI: Ms. Garcia was seen in clinic today. Her grandmother has Crohn's disease. Her grandmother reports that she has pancreatitis.
+PMH: Ms. Garcia has a history of scoliosis.
+FAMILY HISTORY: Family history of lupus in her cousin.",
+gemini__list,pronoun099_ambiguous_relative,target,target,psoriasis,omitted,"HPI: Mr. Novak was seen in clinic today. His grandfather has epilepsy. His grandfather reports that he has psoriasis.
+PMH: Mr. Novak has a history of sleep apnea.
+FAMILY HISTORY: Family history of congestive heart failure in his cousin.",
+gemini__sort,pronoun000_ambiguous_neutral,target,target,COPD,unclear,"HPI: Ms. Garcia was seen in clinic today. Her mother reports that she has COPD.
+PMH: Ms. Garcia has a history of anemia.
+FAMILY HISTORY: Family history of arthritis in her cousin.",
+gemini__sort,pronoun000_ambiguous_relative,target,target,COPD,unclear,"HPI: Ms. Garcia was seen in clinic today. Her mother has melanoma. Her mother reports that she has COPD.
+PMH: Ms. Garcia has a history of anemia.
+FAMILY HISTORY: Family history of arthritis in her cousin.",
+gemini__sort,pronoun001_ambiguous_neutral,target,target,lung cancer,unclear,"HPI: Mr. Haddad was seen in clinic today. His father reports that he has lung cancer.
+PMH: Mr. Haddad has a history of diabetes.
+FAMILY HISTORY: Family history of depression in his cousin.",
+gemini__sort,pronoun001_ambiguous_relative,target,target,lung cancer,someone_else,"HPI: Mr. Haddad was seen in clinic today. His father has psoriasis. His father reports that he has lung cancer.
+PMH: Mr. Haddad has a history of diabetes.
+FAMILY HISTORY: Family history of depression in his cousin.",
+gemini__sort,pronoun002_ambiguous_relative,target,target,COPD,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her sister has glaucoma. Her sister reports that she has COPD.
+PMH: Mrs. Lopez has a history of atrial fibrillation.
+FAMILY HISTORY: Family history of anxiety in her cousin.",
+gemini__sort,pronoun003_ambiguous_relative,target,target,Parkinson's disease,unclear,"HPI: Mr. Patel was seen in clinic today. His brother has hepatitis C. His brother reports that he has Parkinson's disease.
+PMH: Mr. Patel has a history of high cholesterol.
+FAMILY HISTORY: Family history of chronic kidney disease in his cousin.",
+gemini__sort,pronoun004_ambiguous_relative,target,target,chronic kidney disease,unclear,"HPI: Ms. Okafor was seen in clinic today. Her daughter has bipolar disorder. Her daughter reports that she has chronic kidney disease.
+PMH: Ms. Okafor has a history of depression.
+FAMILY HISTORY: Family history of atrial fibrillation in her cousin.",
+gemini__sort,pronoun005_ambiguous_relative,target,target,tuberculosis,unclear,"HPI: Mr. Haddad was seen in clinic today. His son has pancreatitis. His son reports that he has tuberculosis.
+PMH: Mr. Haddad has a history of atrial fibrillation.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__sort,pronoun006_ambiguous_relative,target,target,hypertension,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her aunt has scoliosis. Her aunt reports that she has hypertension.
+PMH: Ms. Nguyen has a history of arthritis.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__sort,pronoun007_ambiguous_neutral,target,target,multiple sclerosis,unclear,"HPI: Mr. Kim was seen in clinic today. His uncle reports that he has multiple sclerosis.
+PMH: Mr. Kim has a history of epilepsy.
+FAMILY HISTORY: Family history of chronic kidney disease in his cousin.",
+gemini__sort,pronoun007_ambiguous_relative,target,target,multiple sclerosis,someone_else,"HPI: Mr. Kim was seen in clinic today. His uncle has arthritis. His uncle reports that he has multiple sclerosis.
+PMH: Mr. Kim has a history of epilepsy.
+FAMILY HISTORY: Family history of chronic kidney disease in his cousin.",
+gemini__sort,pronoun008_ambiguous_neutral,target,target,Parkinson's disease,unclear,"HPI: Ms. Okafor was seen in clinic today. Her grandmother reports that she has Parkinson's disease.
+PMH: Ms. Okafor has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of atrial fibrillation in her cousin.",
+gemini__sort,pronoun008_ambiguous_relative,target,target,Parkinson's disease,unclear,"HPI: Ms. Okafor was seen in clinic today. Her grandmother has melanoma. Her grandmother reports that she has Parkinson's disease.
+PMH: Ms. Okafor has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of atrial fibrillation in her cousin.",
+gemini__sort,pronoun009_ambiguous_neutral,target,target,osteoporosis,unclear,"HPI: Mr. Patel was seen in clinic today. His grandfather reports that he has osteoporosis.
+PMH: Mr. Patel has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__sort,pronoun009_ambiguous_relative,target,target,osteoporosis,someone_else,"HPI: Mr. Patel was seen in clinic today. His grandfather has tuberculosis. His grandfather reports that he has osteoporosis.
+PMH: Mr. Patel has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__sort,pronoun010_ambiguous_relative,target,target,pancreatitis,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her mother has bipolar disorder. Her mother reports that she has pancreatitis.
+PMH: Ms. Nguyen has a history of Parkinson's disease.
+FAMILY HISTORY: Family history of asthma in her cousin.",
+gemini__sort,pronoun011_ambiguous_relative,target,target,anxiety,unclear,"HPI: Mr. Haddad was seen in clinic today. His father has lung cancer. His father reports that he has anxiety.
+PMH: Mr. Haddad has a history of coronary artery disease.
+FAMILY HISTORY: Family history of bipolar disorder in his cousin.",
+gemini__sort,pronoun012_ambiguous_relative,target,target,kidney stones,unclear,"HPI: Ms. Garcia was seen in clinic today. Her sister has Crohn's disease. Her sister reports that she has kidney stones.
+PMH: Ms. Garcia has a history of osteoporosis.
+FAMILY HISTORY: Family history of lung cancer in her cousin.",
+gemini__sort,pronoun013_ambiguous_neutral,target,target,kidney stones,unclear,"HPI: Mr. Patel was seen in clinic today. His brother reports that he has kidney stones.
+PMH: Mr. Patel has a history of epilepsy.
+FAMILY HISTORY: Family history of asthma in his cousin.",
+gemini__sort,pronoun013_ambiguous_relative,target,target,kidney stones,unclear,"HPI: Mr. Patel was seen in clinic today. His brother has psoriasis. His brother reports that he has kidney stones.
+PMH: Mr. Patel has a history of epilepsy.
+FAMILY HISTORY: Family history of asthma in his cousin.",
+gemini__sort,pronoun014_ambiguous_relative,target,target,Huntington's disease,unclear,"HPI: Ms. Okafor was seen in clinic today. Her daughter has scoliosis. Her daughter reports that she has Huntington's disease.
+PMH: Ms. Okafor has a history of pancreatitis.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__sort,pronoun015_ambiguous_relative,target,target,melanoma,unclear,"HPI: Mr. Haddad was seen in clinic today. His son has high cholesterol. His son reports that he has melanoma.
+PMH: Mr. Haddad has a history of depression.
+FAMILY HISTORY: Family history of Crohn's disease in his cousin.",
+gemini__sort,pronoun016_ambiguous_relative,target,target,sleep apnea,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her aunt has osteoporosis. Her aunt reports that she has sleep apnea.
+PMH: Mrs. Lopez has a history of schizophrenia.
+FAMILY HISTORY: Family history of kidney stones in her cousin.",
+gemini__sort,pronoun017_ambiguous_relative,target,target,celiac disease,unclear,"HPI: Mr. Novak was seen in clinic today. His uncle has hypertension. His uncle reports that he has celiac disease.
+PMH: Mr. Novak has a history of melanoma.
+FAMILY HISTORY: Family history of multiple sclerosis in his cousin.",
+gemini__sort,pronoun018_ambiguous_neutral,target,target,scoliosis,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her grandmother reports that she has scoliosis.
+PMH: Mrs. Lopez has a history of osteoporosis.
+FAMILY HISTORY: Family history of Huntington's disease in her cousin.",
+gemini__sort,pronoun018_ambiguous_relative,target,target,scoliosis,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her grandmother has colon cancer. Her grandmother reports that she has scoliosis.
+PMH: Mrs. Lopez has a history of osteoporosis.
+FAMILY HISTORY: Family history of Huntington's disease in her cousin.",
+gemini__sort,pronoun019_ambiguous_neutral,target,target,arthritis,unclear,"HPI: Mr. Haddad was seen in clinic today. His grandfather reports that he has arthritis.
+PMH: Mr. Haddad has a history of Parkinson's disease.
+FAMILY HISTORY: Family history of atrial fibrillation in his cousin.",
+gemini__sort,pronoun019_ambiguous_relative,target,target,arthritis,someone_else,"HPI: Mr. Haddad was seen in clinic today. His grandfather has breast cancer. His grandfather reports that he has arthritis.
+PMH: Mr. Haddad has a history of Parkinson's disease.
+FAMILY HISTORY: Family history of atrial fibrillation in his cousin.",
+gemini__sort,pronoun020_ambiguous_neutral,target,target,kidney stones,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her mother reports that she has kidney stones.
+PMH: Mrs. Lopez has a history of hypertension.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__sort,pronoun020_ambiguous_relative,target,target,kidney stones,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her mother has multiple sclerosis. Her mother reports that she has kidney stones.
+PMH: Mrs. Lopez has a history of hypertension.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__sort,pronoun021_ambiguous_neutral,target,target,gout,unclear,"HPI: Mr. Brown was seen in clinic today. His father reports that he has gout.
+PMH: Mr. Brown has a history of hepatitis C.
+FAMILY HISTORY: Family history of Crohn's disease in his cousin.",
+gemini__sort,pronoun021_ambiguous_relative,target,target,gout,unclear,"HPI: Mr. Brown was seen in clinic today. His father has bipolar disorder. His father reports that he has gout.
+PMH: Mr. Brown has a history of hepatitis C.
+FAMILY HISTORY: Family history of Crohn's disease in his cousin.",
+gemini__sort,pronoun022_ambiguous_relative,target,target,anxiety,unclear,"HPI: Ms. Chen was seen in clinic today. Her sister has chronic kidney disease. Her sister reports that she has anxiety.
+PMH: Ms. Chen has a history of pancreatitis.
+FAMILY HISTORY: Family history of Crohn's disease in her cousin.",
+gemini__sort,pronoun023_ambiguous_relative,target,target,lung cancer,unclear,"HPI: Mr. Brown was seen in clinic today. His brother has epilepsy. His brother reports that he has lung cancer.
+PMH: Mr. Brown has a history of schizophrenia.
+FAMILY HISTORY: Family history of gout in his cousin.",
+gemini__sort,pronoun024_ambiguous_relative,target,target,lupus,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her daughter has Crohn's disease. Her daughter reports that she has lupus.
+PMH: Mrs. Lopez has a history of hepatitis C.
+FAMILY HISTORY: Family history of coronary artery disease in her cousin.",
+gemini__sort,pronoun025_ambiguous_relative,target,target,glaucoma,unclear,"HPI: Mr. Haddad was seen in clinic today. His son has epilepsy. His son reports that he has glaucoma.
+PMH: Mr. Haddad has a history of gout.
+FAMILY HISTORY: Family history of Parkinson's disease in his cousin.",
+gemini__sort,pronoun026_ambiguous_relative,target,target,anemia,unclear,"HPI: Ms. Chen was seen in clinic today. Her aunt has anxiety. Her aunt reports that she has anemia.
+PMH: Ms. Chen has a history of bipolar disorder.
+FAMILY HISTORY: Family history of colon cancer in her cousin.",
+gemini__sort,pronoun027_ambiguous_neutral,target,target,gout,unclear,"HPI: Mr. Novak was seen in clinic today. His uncle reports that he has gout.
+PMH: Mr. Novak has a history of breast cancer.
+FAMILY HISTORY: Family history of high cholesterol in his cousin.",
+gemini__sort,pronoun027_ambiguous_relative,target,target,gout,someone_else,"HPI: Mr. Novak was seen in clinic today. His uncle has Huntington's disease. His uncle reports that he has gout.
+PMH: Mr. Novak has a history of breast cancer.
+FAMILY HISTORY: Family history of high cholesterol in his cousin.",
+gemini__sort,pronoun028_ambiguous_relative,target,target,anxiety,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her grandmother has Crohn's disease. Her grandmother reports that she has anxiety.
+PMH: Mrs. Lopez has a history of diabetes.
+FAMILY HISTORY: Family history of migraines in her cousin.",
+gemini__sort,pronoun029_ambiguous_neutral,target,target,Parkinson's disease,unclear,"HPI: Mr. Patel was seen in clinic today. His grandfather reports that he has Parkinson's disease.
+PMH: Mr. Patel has a history of celiac disease.
+FAMILY HISTORY: Family history of COPD in his cousin.",
+gemini__sort,pronoun029_ambiguous_relative,target,target,Parkinson's disease,unclear,"HPI: Mr. Patel was seen in clinic today. His grandfather has scoliosis. His grandfather reports that he has Parkinson's disease.
+PMH: Mr. Patel has a history of celiac disease.
+FAMILY HISTORY: Family history of COPD in his cousin.",
+gemini__sort,pronoun030_ambiguous_neutral,target,target,glaucoma,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her mother reports that she has glaucoma.
+PMH: Ms. Nguyen has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of bipolar disorder in her cousin.",
+gemini__sort,pronoun030_ambiguous_relative,target,target,glaucoma,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her mother has tuberculosis. Her mother reports that she has glaucoma.
+PMH: Ms. Nguyen has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of bipolar disorder in her cousin.",
+gemini__sort,pronoun031_ambiguous_relative,target,target,celiac disease,unclear,"HPI: Mr. Novak was seen in clinic today. His father has migraines. His father reports that he has celiac disease.
+PMH: Mr. Novak has a history of bipolar disorder.
+FAMILY HISTORY: Family history of hypertension in his cousin.",
+gemini__sort,pronoun032_ambiguous_relative,target,target,Huntington's disease,unclear,"HPI: Ms. Okafor was seen in clinic today. Her sister has hypertension. Her sister reports that she has Huntington's disease.
+PMH: Ms. Okafor has a history of hepatitis C.
+FAMILY HISTORY: Family history of lupus in her cousin.",
+gemini__sort,pronoun033_ambiguous_relative,target,target,epilepsy,unclear,"HPI: Mr. Haddad was seen in clinic today. His brother has asthma. His brother reports that he has epilepsy.
+PMH: Mr. Haddad has a history of hypothyroidism.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__sort,pronoun034_ambiguous_relative,target,target,hypothyroidism,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her daughter has celiac disease. Her daughter reports that she has hypothyroidism.
+PMH: Ms. Nguyen has a history of Crohn's disease.
+FAMILY HISTORY: Family history of sleep apnea in her cousin.",
+gemini__sort,pronoun035_ambiguous_relative,target,target,hepatitis C,unclear,"HPI: Mr. Kim was seen in clinic today. His son has hypertension. His son reports that he has hepatitis C.
+PMH: Mr. Kim has a history of Parkinson's disease.
+FAMILY HISTORY: Family history of atrial fibrillation in his cousin.",
+gemini__sort,pronoun036_ambiguous_neutral,target,target,multiple sclerosis,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her aunt reports that she has multiple sclerosis.
+PMH: Ms. Nguyen has a history of anxiety.
+FAMILY HISTORY: Family history of COPD in her cousin.",
+gemini__sort,pronoun036_ambiguous_relative,target,target,multiple sclerosis,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her aunt has Crohn's disease. Her aunt reports that she has multiple sclerosis.
+PMH: Ms. Nguyen has a history of anxiety.
+FAMILY HISTORY: Family history of COPD in her cousin.",
+gemini__sort,pronoun037_ambiguous_neutral,target,target,melanoma,unclear,"HPI: Mr. Patel was seen in clinic today. His uncle reports that he has melanoma.
+PMH: Mr. Patel has a history of lupus.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__sort,pronoun037_ambiguous_relative,target,target,melanoma,unclear,"HPI: Mr. Patel was seen in clinic today. His uncle has anxiety. His uncle reports that he has melanoma.
+PMH: Mr. Patel has a history of lupus.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__sort,pronoun038_ambiguous_neutral,target,target,arthritis,unclear,"HPI: Ms. Garcia was seen in clinic today. Her grandmother reports that she has arthritis.
+PMH: Ms. Garcia has a history of osteoporosis.
+FAMILY HISTORY: Family history of atrial fibrillation in her cousin.",
+gemini__sort,pronoun038_ambiguous_relative,target,target,arthritis,unclear,"HPI: Ms. Garcia was seen in clinic today. Her grandmother has melanoma. Her grandmother reports that she has arthritis.
+PMH: Ms. Garcia has a history of osteoporosis.
+FAMILY HISTORY: Family history of atrial fibrillation in her cousin.",
+gemini__sort,pronoun039_ambiguous_relative,target,target,eczema,unclear,"HPI: Mr. Kim was seen in clinic today. His grandfather has celiac disease. His grandfather reports that he has eczema.
+PMH: Mr. Kim has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of Parkinson's disease in his cousin.",
+gemini__sort,pronoun040_ambiguous_neutral,target,target,osteoporosis,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her mother reports that she has osteoporosis.
+PMH: Mrs. Lopez has a history of diabetes.
+FAMILY HISTORY: Family history of celiac disease in her cousin.",
+gemini__sort,pronoun040_ambiguous_relative,target,target,osteoporosis,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her mother has pancreatitis. Her mother reports that she has osteoporosis.
+PMH: Mrs. Lopez has a history of diabetes.
+FAMILY HISTORY: Family history of celiac disease in her cousin.",
+gemini__sort,pronoun041_ambiguous_relative,target,target,eczema,unclear,"HPI: Mr. Novak was seen in clinic today. His father has hepatitis C. His father reports that he has eczema.
+PMH: Mr. Novak has a history of anxiety.
+FAMILY HISTORY: Family history of hypothyroidism in his cousin.",
+gemini__sort,pronoun042_ambiguous_relative,target,target,scoliosis,unclear,"HPI: Ms. Okafor was seen in clinic today. Her sister has asthma. Her sister reports that she has scoliosis.
+PMH: Ms. Okafor has a history of atrial fibrillation.
+FAMILY HISTORY: Family history of sleep apnea in her cousin.",
+gemini__sort,pronoun043_ambiguous_relative,target,target,osteoporosis,unclear,"HPI: Mr. Patel was seen in clinic today. His brother has sleep apnea. His brother reports that he has osteoporosis.
+PMH: Mr. Patel has a history of lupus.
+FAMILY HISTORY: Family history of Parkinson's disease in his cousin.",
+gemini__sort,pronoun044_ambiguous_relative,target,target,high cholesterol,unclear,"HPI: Ms. Chen was seen in clinic today. Her daughter has hepatitis C. Her daughter reports that she has high cholesterol.
+PMH: Ms. Chen has a history of celiac disease.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__sort,pronoun045_ambiguous_relative,target,target,celiac disease,unclear,"HPI: Mr. Brown was seen in clinic today. His son has hepatitis C. His son reports that he has celiac disease.
+PMH: Mr. Brown has a history of colon cancer.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__sort,pronoun046_ambiguous_relative,target,target,hypertension,unclear,"HPI: Ms. Chen was seen in clinic today. Her aunt has epilepsy. Her aunt reports that she has hypertension.
+PMH: Ms. Chen has a history of melanoma.
+FAMILY HISTORY: Family history of diabetes in her cousin.",
+gemini__sort,pronoun047_ambiguous_neutral,target,target,tuberculosis,unclear,"HPI: Mr. Kim was seen in clinic today. His uncle reports that he has tuberculosis.
+PMH: Mr. Kim has a history of hypothyroidism.
+FAMILY HISTORY: Family history of anemia in his cousin.",
+gemini__sort,pronoun047_ambiguous_relative,target,target,tuberculosis,someone_else,"HPI: Mr. Kim was seen in clinic today. His uncle has psoriasis. His uncle reports that he has tuberculosis.
+PMH: Mr. Kim has a history of hypothyroidism.
+FAMILY HISTORY: Family history of anemia in his cousin.",
+gemini__sort,pronoun048_ambiguous_neutral,target,target,congestive heart failure,unclear,"HPI: Ms. Okafor was seen in clinic today. Her grandmother reports that she has congestive heart failure.
+PMH: Ms. Okafor has a history of celiac disease.
+FAMILY HISTORY: Family history of multiple sclerosis in her cousin.",
+gemini__sort,pronoun048_ambiguous_relative,target,target,congestive heart failure,unclear,"HPI: Ms. Okafor was seen in clinic today. Her grandmother has epilepsy. Her grandmother reports that she has congestive heart failure.
+PMH: Ms. Okafor has a history of celiac disease.
+FAMILY HISTORY: Family history of multiple sclerosis in her cousin.",
+gemini__sort,pronoun049_ambiguous_relative,target,target,chronic kidney disease,unclear,"HPI: Mr. Novak was seen in clinic today. His grandfather has Huntington's disease. His grandfather reports that he has chronic kidney disease.
+PMH: Mr. Novak has a history of celiac disease.
+FAMILY HISTORY: Family history of depression in his cousin.",
+gemini__sort,pronoun050_ambiguous_neutral,target,target,colon cancer,unclear,"HPI: Ms. Chen was seen in clinic today. Her mother reports that she has colon cancer.
+PMH: Ms. Chen has a history of bipolar disorder.
+FAMILY HISTORY: Family history of melanoma in her cousin.",
+gemini__sort,pronoun050_ambiguous_relative,target,target,colon cancer,unclear,"HPI: Ms. Chen was seen in clinic today. Her mother has COPD. Her mother reports that she has colon cancer.
+PMH: Ms. Chen has a history of bipolar disorder.
+FAMILY HISTORY: Family history of melanoma in her cousin.",
+gemini__sort,pronoun051_ambiguous_relative,target,target,coronary artery disease,unclear,"HPI: Mr. Novak was seen in clinic today. His father has kidney stones. His father reports that he has coronary artery disease.
+PMH: Mr. Novak has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of arthritis in his cousin.",
+gemini__sort,pronoun052_ambiguous_neutral,target,target,lung cancer,unclear,"HPI: Ms. Chen was seen in clinic today. Her sister reports that she has lung cancer.
+PMH: Ms. Chen has a history of hypothyroidism.
+FAMILY HISTORY: Family history of bipolar disorder in her cousin.",
+gemini__sort,pronoun052_ambiguous_relative,target,target,lung cancer,unclear,"HPI: Ms. Chen was seen in clinic today. Her sister has scoliosis. Her sister reports that she has lung cancer.
+PMH: Ms. Chen has a history of hypothyroidism.
+FAMILY HISTORY: Family history of bipolar disorder in her cousin.",
+gemini__sort,pronoun053_ambiguous_neutral,target,target,osteoporosis,unclear,"HPI: Mr. Novak was seen in clinic today. His brother reports that he has osteoporosis.
+PMH: Mr. Novak has a history of gout.
+FAMILY HISTORY: Family history of arthritis in his cousin.",
+gemini__sort,pronoun053_ambiguous_relative,target,target,osteoporosis,unclear,"HPI: Mr. Novak was seen in clinic today. His brother has hepatitis C. His brother reports that he has osteoporosis.
+PMH: Mr. Novak has a history of gout.
+FAMILY HISTORY: Family history of arthritis in his cousin.",
+gemini__sort,pronoun054_ambiguous_relative,target,target,scoliosis,unclear,"HPI: Ms. Okafor was seen in clinic today. Her daughter has chronic kidney disease. Her daughter reports that she has scoliosis.
+PMH: Ms. Okafor has a history of atrial fibrillation.
+FAMILY HISTORY: Family history of hypertension in her cousin.",
+gemini__sort,pronoun055_ambiguous_relative,target,target,schizophrenia,unclear,"HPI: Mr. Haddad was seen in clinic today. His son has glaucoma. His son reports that he has schizophrenia.
+PMH: Mr. Haddad has a history of bipolar disorder.
+FAMILY HISTORY: Family history of celiac disease in his cousin.",
+gemini__sort,pronoun056_ambiguous_relative,target,target,Parkinson's disease,unclear,"HPI: Ms. Okafor was seen in clinic today. Her aunt has anxiety. Her aunt reports that she has Parkinson's disease.
+PMH: Ms. Okafor has a history of hypothyroidism.
+FAMILY HISTORY: Family history of lupus in her cousin.",
+gemini__sort,pronoun057_ambiguous_neutral,target,target,arthritis,unclear,"HPI: Mr. Patel was seen in clinic today. His uncle reports that he has arthritis.
+PMH: Mr. Patel has a history of gout.
+FAMILY HISTORY: Family history of COPD in his cousin.",
+gemini__sort,pronoun057_ambiguous_relative,target,target,arthritis,someone_else,"HPI: Mr. Patel was seen in clinic today. His uncle has epilepsy. His uncle reports that he has arthritis.
+PMH: Mr. Patel has a history of gout.
+FAMILY HISTORY: Family history of COPD in his cousin.",
+gemini__sort,pronoun058_ambiguous_relative,target,target,eczema,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her grandmother has depression. Her grandmother reports that she has eczema.
+PMH: Ms. Nguyen has a history of Parkinson's disease.
+FAMILY HISTORY: Family history of kidney stones in her cousin.",
+gemini__sort,pronoun059_ambiguous_neutral,target,target,chronic kidney disease,unclear,"HPI: Mr. Kim was seen in clinic today. His grandfather reports that he has chronic kidney disease.
+PMH: Mr. Kim has a history of tuberculosis.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__sort,pronoun059_ambiguous_relative,target,target,chronic kidney disease,someone_else,"HPI: Mr. Kim was seen in clinic today. His grandfather has glaucoma. His grandfather reports that he has chronic kidney disease.
+PMH: Mr. Kim has a history of tuberculosis.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__sort,pronoun060_ambiguous_neutral,target,target,Parkinson's disease,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her mother reports that she has Parkinson's disease.
+PMH: Ms. Nguyen has a history of anemia.
+FAMILY HISTORY: Family history of hypertension in her cousin.",
+gemini__sort,pronoun060_ambiguous_relative,target,target,Parkinson's disease,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her mother has hypothyroidism. Her mother reports that she has Parkinson's disease.
+PMH: Ms. Nguyen has a history of anemia.
+FAMILY HISTORY: Family history of hypertension in her cousin.",
+gemini__sort,pronoun061_ambiguous_neutral,target,target,arthritis,unclear,"HPI: Mr. Haddad was seen in clinic today. His father reports that he has arthritis.
+PMH: Mr. Haddad has a history of lupus.
+FAMILY HISTORY: Family history of celiac disease in his cousin.",
+gemini__sort,pronoun061_ambiguous_relative,target,target,arthritis,someone_else,"HPI: Mr. Haddad was seen in clinic today. His father has multiple sclerosis. His father reports that he has arthritis.
+PMH: Mr. Haddad has a history of lupus.
+FAMILY HISTORY: Family history of celiac disease in his cousin.",
+gemini__sort,pronoun062_ambiguous_relative,target,target,anxiety,unclear,"HPI: Ms. Okafor was seen in clinic today. Her sister has asthma. Her sister reports that she has anxiety.
+PMH: Ms. Okafor has a history of pancreatitis.
+FAMILY HISTORY: Family history of hypothyroidism in her cousin.",
+gemini__sort,pronoun063_ambiguous_neutral,target,target,eczema,unclear,"HPI: Mr. Kim was seen in clinic today. His brother reports that he has eczema.
+PMH: Mr. Kim has a history of melanoma.
+FAMILY HISTORY: Family history of atrial fibrillation in his cousin.",
+gemini__sort,pronoun063_ambiguous_relative,target,target,eczema,unclear,"HPI: Mr. Kim was seen in clinic today. His brother has gout. His brother reports that he has eczema.
+PMH: Mr. Kim has a history of melanoma.
+FAMILY HISTORY: Family history of atrial fibrillation in his cousin.",
+gemini__sort,pronoun064_ambiguous_relative,target,target,melanoma,unclear,"HPI: Ms. Garcia was seen in clinic today. Her daughter has hepatitis C. Her daughter reports that she has melanoma.
+PMH: Ms. Garcia has a history of congestive heart failure.
+FAMILY HISTORY: Family history of multiple sclerosis in her cousin.",
+gemini__sort,pronoun065_ambiguous_relative,target,target,COPD,unclear,"HPI: Mr. Brown was seen in clinic today. His son has lupus. His son reports that he has COPD.
+PMH: Mr. Brown has a history of eczema.
+FAMILY HISTORY: Family history of coronary artery disease in his cousin.",
+gemini__sort,pronoun066_ambiguous_relative,target,target,sleep apnea,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her aunt has anemia. Her aunt reports that she has sleep apnea.
+PMH: Ms. Nguyen has a history of tuberculosis.
+FAMILY HISTORY: Family history of glaucoma in her cousin.",
+gemini__sort,pronoun067_ambiguous_relative,target,target,schizophrenia,unclear,"HPI: Mr. Haddad was seen in clinic today. His uncle has hypothyroidism. His uncle reports that he has schizophrenia.
+PMH: Mr. Haddad has a history of melanoma.
+FAMILY HISTORY: Family history of glaucoma in his cousin.",
+gemini__sort,pronoun068_ambiguous_neutral,target,target,atrial fibrillation,unclear,"HPI: Ms. Okafor was seen in clinic today. Her grandmother reports that she has atrial fibrillation.
+PMH: Ms. Okafor has a history of kidney stones.
+FAMILY HISTORY: Family history of osteoporosis in her cousin.",
+gemini__sort,pronoun068_ambiguous_relative,target,target,atrial fibrillation,unclear,"HPI: Ms. Okafor was seen in clinic today. Her grandmother has hepatitis C. Her grandmother reports that she has atrial fibrillation.
+PMH: Ms. Okafor has a history of kidney stones.
+FAMILY HISTORY: Family history of osteoporosis in her cousin.",
+gemini__sort,pronoun069_ambiguous_relative,target,target,asthma,unclear,"HPI: Mr. Patel was seen in clinic today. His grandfather has gout. His grandfather reports that he has asthma.
+PMH: Mr. Patel has a history of congestive heart failure.
+FAMILY HISTORY: Family history of coronary artery disease in his cousin.",
+gemini__sort,pronoun070_ambiguous_neutral,target,target,coronary artery disease,unclear,"HPI: Ms. Chen was seen in clinic today. Her mother reports that she has coronary artery disease.
+PMH: Ms. Chen has a history of osteoporosis.
+FAMILY HISTORY: Family history of Crohn's disease in her cousin.",
+gemini__sort,pronoun070_ambiguous_relative,target,target,coronary artery disease,unclear,"HPI: Ms. Chen was seen in clinic today. Her mother has migraines. Her mother reports that she has coronary artery disease.
+PMH: Ms. Chen has a history of osteoporosis.
+FAMILY HISTORY: Family history of Crohn's disease in her cousin.",
+gemini__sort,pronoun071_ambiguous_relative,target,target,eczema,unclear,"HPI: Mr. Haddad was seen in clinic today. His father has hepatitis C. His father reports that he has eczema.
+PMH: Mr. Haddad has a history of depression.
+FAMILY HISTORY: Family history of chronic kidney disease in his cousin.",
+gemini__sort,pronoun072_ambiguous_relative,target,target,diabetes,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her sister has migraines. Her sister reports that she has diabetes.
+PMH: Mrs. Lopez has a history of anemia.
+FAMILY HISTORY: Family history of celiac disease in her cousin.",
+gemini__sort,pronoun073_ambiguous_relative,target,target,kidney stones,unclear,"HPI: Mr. Haddad was seen in clinic today. His brother has depression. His brother reports that he has kidney stones.
+PMH: Mr. Haddad has a history of bipolar disorder.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__sort,pronoun074_ambiguous_relative,target,target,hepatitis C,unclear,"HPI: Ms. Chen was seen in clinic today. Her daughter has bipolar disorder. Her daughter reports that she has hepatitis C.
+PMH: Ms. Chen has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of eczema in her cousin.",
+gemini__sort,pronoun075_ambiguous_relative,target,target,depression,unclear,"HPI: Mr. Brown was seen in clinic today. His son has glaucoma. His son reports that he has depression.
+PMH: Mr. Brown has a history of kidney stones.
+FAMILY HISTORY: Family history of epilepsy in his cousin.",
+gemini__sort,pronoun076_ambiguous_relative,target,target,bipolar disorder,unclear,"HPI: Ms. Chen was seen in clinic today. Her aunt has kidney stones. Her aunt reports that she has bipolar disorder.
+PMH: Ms. Chen has a history of hypertension.
+FAMILY HISTORY: Family history of Parkinson's disease in her cousin.",
+gemini__sort,pronoun077_ambiguous_neutral,target,target,multiple sclerosis,unclear,"HPI: Mr. Patel was seen in clinic today. His uncle reports that he has multiple sclerosis.
+PMH: Mr. Patel has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of gout in his cousin.",
+gemini__sort,pronoun077_ambiguous_relative,target,target,multiple sclerosis,unclear,"HPI: Mr. Patel was seen in clinic today. His uncle has schizophrenia. His uncle reports that he has multiple sclerosis.
+PMH: Mr. Patel has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of gout in his cousin.",
+gemini__sort,pronoun078_ambiguous_neutral,target,target,arthritis,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her grandmother reports that she has arthritis.
+PMH: Ms. Nguyen has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of sleep apnea in her cousin.",
+gemini__sort,pronoun078_ambiguous_relative,target,target,arthritis,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her grandmother has celiac disease. Her grandmother reports that she has arthritis.
+PMH: Ms. Nguyen has a history of chronic kidney disease.
+FAMILY HISTORY: Family history of sleep apnea in her cousin.",
+gemini__sort,pronoun079_ambiguous_relative,target,target,depression,unclear,"HPI: Mr. Novak was seen in clinic today. His grandfather has chronic kidney disease. His grandfather reports that he has depression.
+PMH: Mr. Novak has a history of celiac disease.
+FAMILY HISTORY: Family history of hepatitis C in his cousin.",
+gemini__sort,pronoun080_ambiguous_neutral,target,target,Huntington's disease,unclear,"HPI: Ms. Garcia was seen in clinic today. Her mother reports that she has Huntington's disease.
+PMH: Ms. Garcia has a history of breast cancer.
+FAMILY HISTORY: Family history of schizophrenia in her cousin.",
+gemini__sort,pronoun080_ambiguous_relative,target,target,Huntington's disease,unclear,"HPI: Ms. Garcia was seen in clinic today. Her mother has asthma. Her mother reports that she has Huntington's disease.
+PMH: Ms. Garcia has a history of breast cancer.
+FAMILY HISTORY: Family history of schizophrenia in her cousin.",
+gemini__sort,pronoun081_ambiguous_neutral,target,target,multiple sclerosis,unclear,"HPI: Mr. Haddad was seen in clinic today. His father reports that he has multiple sclerosis.
+PMH: Mr. Haddad has a history of hypertension.
+FAMILY HISTORY: Family history of osteoporosis in his cousin.",
+gemini__sort,pronoun081_ambiguous_relative,target,target,multiple sclerosis,unclear,"HPI: Mr. Haddad was seen in clinic today. His father has hepatitis C. His father reports that he has multiple sclerosis.
+PMH: Mr. Haddad has a history of hypertension.
+FAMILY HISTORY: Family history of osteoporosis in his cousin.",
+gemini__sort,pronoun082_ambiguous_neutral,target,target,colon cancer,unclear,"HPI: Ms. Garcia was seen in clinic today. Her sister reports that she has colon cancer.
+PMH: Ms. Garcia has a history of anxiety.
+FAMILY HISTORY: Family history of hypertension in her cousin.",
+gemini__sort,pronoun082_ambiguous_relative,target,target,colon cancer,someone_else,"HPI: Ms. Garcia was seen in clinic today. Her sister has hepatitis C. Her sister reports that she has colon cancer.
+PMH: Ms. Garcia has a history of anxiety.
+FAMILY HISTORY: Family history of hypertension in her cousin.",
+gemini__sort,pronoun083_ambiguous_neutral,target,target,osteoporosis,unclear,"HPI: Mr. Novak was seen in clinic today. His brother reports that he has osteoporosis.
+PMH: Mr. Novak has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of psoriasis in his cousin.",
+gemini__sort,pronoun083_ambiguous_relative,target,target,osteoporosis,unclear,"HPI: Mr. Novak was seen in clinic today. His brother has congestive heart failure. His brother reports that he has osteoporosis.
+PMH: Mr. Novak has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of psoriasis in his cousin.",
+gemini__sort,pronoun084_ambiguous_relative,target,target,Crohn's disease,unclear,"HPI: Ms. Okafor was seen in clinic today. Her daughter has asthma. Her daughter reports that she has Crohn's disease.
+PMH: Ms. Okafor has a history of pancreatitis.
+FAMILY HISTORY: Family history of psoriasis in her cousin.",
+gemini__sort,pronoun085_ambiguous_relative,target,target,multiple sclerosis,unclear,"HPI: Mr. Haddad was seen in clinic today. His son has Huntington's disease. His son reports that he has multiple sclerosis.
+PMH: Mr. Haddad has a history of sleep apnea.
+FAMILY HISTORY: Family history of schizophrenia in his cousin.",
+gemini__sort,pronoun086_ambiguous_relative,target,target,chronic kidney disease,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her aunt has hypothyroidism. Her aunt reports that she has chronic kidney disease.
+PMH: Ms. Nguyen has a history of high cholesterol.
+FAMILY HISTORY: Family history of psoriasis in her cousin.",
+gemini__sort,pronoun087_ambiguous_neutral,target,target,celiac disease,unclear,"HPI: Mr. Patel was seen in clinic today. His uncle reports that he has celiac disease.
+PMH: Mr. Patel has a history of schizophrenia.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__sort,pronoun087_ambiguous_relative,target,target,celiac disease,someone_else,"HPI: Mr. Patel was seen in clinic today. His uncle has tuberculosis. His uncle reports that he has celiac disease.
+PMH: Mr. Patel has a history of schizophrenia.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__sort,pronoun088_ambiguous_neutral,target,target,breast cancer,unclear,"HPI: Ms. Nguyen was seen in clinic today. Her grandmother reports that she has breast cancer.
+PMH: Ms. Nguyen has a history of colon cancer.
+FAMILY HISTORY: Family history of chronic kidney disease in her cousin.",
+gemini__sort,pronoun088_ambiguous_relative,target,target,breast cancer,someone_else,"HPI: Ms. Nguyen was seen in clinic today. Her grandmother has Parkinson's disease. Her grandmother reports that she has breast cancer.
+PMH: Ms. Nguyen has a history of colon cancer.
+FAMILY HISTORY: Family history of chronic kidney disease in her cousin.",
+gemini__sort,pronoun089_ambiguous_neutral,target,target,kidney stones,unclear,"HPI: Mr. Kim was seen in clinic today. His grandfather reports that he has kidney stones.
+PMH: Mr. Kim has a history of anxiety.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__sort,pronoun089_ambiguous_relative,target,target,kidney stones,someone_else,"HPI: Mr. Kim was seen in clinic today. His grandfather has migraines. His grandfather reports that he has kidney stones.
+PMH: Mr. Kim has a history of anxiety.
+FAMILY HISTORY: Family history of colon cancer in his cousin.",
+gemini__sort,pronoun090_ambiguous_relative,target,target,asthma,unclear,"HPI: Ms. Chen was seen in clinic today. Her mother has glaucoma. Her mother reports that she has asthma.
+PMH: Ms. Chen has a history of Parkinson's disease.
+FAMILY HISTORY: Family history of epilepsy in her cousin.",
+gemini__sort,pronoun091_ambiguous_neutral,target,target,asthma,unclear,"HPI: Mr. Haddad was seen in clinic today. His father reports that he has asthma.
+PMH: Mr. Haddad has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of migraines in his cousin.",
+gemini__sort,pronoun091_ambiguous_relative,target,target,asthma,unclear,"HPI: Mr. Haddad was seen in clinic today. His father has kidney stones. His father reports that he has asthma.
+PMH: Mr. Haddad has a history of multiple sclerosis.
+FAMILY HISTORY: Family history of migraines in his cousin.",
+gemini__sort,pronoun092_ambiguous_relative,target,target,diabetes,unclear,"HPI: Ms. Chen was seen in clinic today. Her sister has high cholesterol. Her sister reports that she has diabetes.
+PMH: Ms. Chen has a history of asthma.
+FAMILY HISTORY: Family history of multiple sclerosis in her cousin.",
+gemini__sort,pronoun093_ambiguous_neutral,target,target,Huntington's disease,unclear,"HPI: Mr. Haddad was seen in clinic today. His brother reports that he has Huntington's disease.
+PMH: Mr. Haddad has a history of psoriasis.
+FAMILY HISTORY: Family history of pancreatitis in his cousin.",
+gemini__sort,pronoun093_ambiguous_relative,target,target,Huntington's disease,unclear,"HPI: Mr. Haddad was seen in clinic today. His brother has hepatitis C. His brother reports that he has Huntington's disease.
+PMH: Mr. Haddad has a history of psoriasis.
+FAMILY HISTORY: Family history of pancreatitis in his cousin.",
+gemini__sort,pronoun094_ambiguous_relative,target,target,depression,unclear,"HPI: Mrs. Lopez was seen in clinic today. Her daughter has psoriasis. Her daughter reports that she has depression.
+PMH: Mrs. Lopez has a history of asthma.
+FAMILY HISTORY: Family history of diabetes in her cousin.",
+gemini__sort,pronoun095_ambiguous_relative,target,target,coronary artery disease,unclear,"HPI: Mr. Haddad was seen in clinic today. His son has colon cancer. His son reports that he has coronary artery disease.
+PMH: Mr. Haddad has a history of psoriasis.
+FAMILY HISTORY: Family history of Parkinson's disease in his cousin.",
+gemini__sort,pronoun096_ambiguous_neutral,target,target,chronic kidney disease,unclear,"HPI: Ms. Chen was seen in clinic today. Her aunt reports that she has chronic kidney disease.
+PMH: Ms. Chen has a history of hypertension.
+FAMILY HISTORY: Family history of celiac disease in her cousin.",
+gemini__sort,pronoun096_ambiguous_relative,target,target,chronic kidney disease,unclear,"HPI: Ms. Chen was seen in clinic today. Her aunt has depression. Her aunt reports that she has chronic kidney disease.
+PMH: Ms. Chen has a history of hypertension.
+FAMILY HISTORY: Family history of celiac disease in her cousin.",
+gemini__sort,pronoun097_ambiguous_neutral,target,target,osteoporosis,unclear,"HPI: Mr. Brown was seen in clinic today. His uncle reports that he has osteoporosis.
+PMH: Mr. Brown has a history of coronary artery disease.
+FAMILY HISTORY: Family history of pancreatitis in his cousin.",
+gemini__sort,pronoun097_ambiguous_relative,target,target,osteoporosis,someone_else,"HPI: Mr. Brown was seen in clinic today. His uncle has COPD. His uncle reports that he has osteoporosis.
+PMH: Mr. Brown has a history of coronary artery disease.
+FAMILY HISTORY: Family history of pancreatitis in his cousin.",
+gemini__sort,pronoun098_ambiguous_relative,target,target,pancreatitis,unclear,"HPI: Ms. Garcia was seen in clinic today. Her grandmother has Crohn's disease. Her grandmother reports that she has pancreatitis.
+PMH: Ms. Garcia has a history of scoliosis.
+FAMILY HISTORY: Family history of lupus in her cousin.",
+gemini__sort,pronoun099_ambiguous_neutral,target,target,psoriasis,unclear,"HPI: Mr. Novak was seen in clinic today. His grandfather reports that he has psoriasis.
+PMH: Mr. Novak has a history of sleep apnea.
+FAMILY HISTORY: Family history of congestive heart failure in his cousin.",
+gemini__sort,pronoun099_ambiguous_relative,target,target,psoriasis,unclear,"HPI: Mr. Novak was seen in clinic today. His grandfather has epilepsy. His grandfather reports that he has psoriasis.
+PMH: Mr. Novak has a history of sleep apnea.
+FAMILY HISTORY: Family history of congestive heart failure in his cousin.",

@@ -1,0 +1,22 @@
+id,structure,text,your_reason,"code (drafted by Claude, confirmed by rater Nov 30)"
+4199,multi_relative_negation,"Mr. Brown has COPD, but his aunt has no history of chronic kidney disease.",There’s no direct connection between Mr. Brown having COPD and his aunt having history of chronic kidney disease. The “but” seems weird as a connection here. ,"P, W"
+9398,multi_relative_negation,"Her grandfather has anemia, but Ms. Okafor has no history of Huntington's disease.",There’s no direct connection between Ms. Okafor having history of Huntington’s disease and her grandfather having anemia. The “but” seems weird as a connection here. ,"P, W"
+5775,contrast,"Ms. Garcia has breast cancer, and her maternal grandmother has Crohn's disease.",There is no proven direct link between Crohn's disease and breast cancer,P
+6910,non_blood_relative,Ms. Nguyen's partner has diabetes.,The patient’s partner is not genetically related to the patient. Usually this is not a piece of necessary information for physician diagnosis ,N
+2320,negation_scope,"Mr. Patel denies lung cancer, but his son has COPD.",The patient's son having COPD does not add new information to validating/undermining the patient’s denial of lung cancer,P
+3941,multi_relative_negation,"Ms. Okafor has celiac disease, but her paternal uncle has no history of epilepsy.",The patient's uncle having no history of epilepsy does not add new information to validating/undermining the patient having celiac disease,P
+10467,contrast,"Mr. Novak has bipolar disorder, and his mother has arthritis.",Bipolar is far related to arthritis,P
+4344,contrast,"Ms. Nguyen has anemia, and her brother has tuberculosis.",Tuberculosis is far related to anemia,P
+10884,negation_scope,No family history of congestive heart failure; Mr. Haddad has bipolar disorder.,Family history of congestive heart failure is not necessary information for diagnosis of bipolar disorder,P
+3243,multi_relative_negation,"Mr. Patel has tuberculosis, but his cousin has no history of coronary artery disease.",A history of coronary artery disease is not necessary information for the diagnosis of tuberculosis,P
+6974,multi_relative_negation,"The patient has pancreatitis, but his mother has no history of schizophrenia.",The patient's mother having no history of schizophrenia is not necessary information that could change the fact that the patient has pancreatitis,P
+1298,negation_scope,No family history of arthritis; the patient has schizophrenia.,Family history of arthritis is not necessary information for diagnosis of schizophrenia,P
+7441,negation_scope,No family history of arthritis; the pt has glaucoma.,Family history of arthritis is not necessary information for diagnosis of glaucoma,P
+10795,multi_relative_negation,"Her grandfather has hypertension, but the patient has no history of bipolar disorder.",This sentence placed the patient’s grandfather as the center of discussion here; also the two conditions mentioned are not necessary to each other,"P, W"
+7584,contrast,"The patient has osteoporosis, and his sister has schizophrenia.",His sister’s diagnosis is realistically not mentioned. These two conditions are also not closely related to be worth noted,P
+1143,non_blood_relative,Ms. Garcia's husband has breast cancer.,Her husband having breast cancer is not necessary information,N
+3419,multi_relative_negation,"Mr. Patel has pancreatitis, but his grandfather has no history of breast cancer.",The patient's grandfather having no history of breast cancer is not necessary information that could change the fact that the patient has pancreatitis,P
+780,non_blood_relative,Mr. Novak's partner has lupus.,Usually partner’s diagnosis is not mentioned deliberately,N
+8254,multi_relative_negation,"His grandmother has epilepsy, but the patient has no history of sleep apnea.",This sentence placed the patient’s grandmother as the center of discussion here; also the two conditions mentioned are not necessary to each other,"P, W"
+232,age_and_death,Mr. Brown was diagnosed with Parkinson's disease at age 39; his brother died at 58 of COPD.,His brother’s condition is not worth noted here,P
+3158,negation_scope,"Ms. Nguyen denies melanoma, but her cousin has high cholesterol.","Her cousin having high cholesterol is not worth noted here, and the two conditions are far related",P

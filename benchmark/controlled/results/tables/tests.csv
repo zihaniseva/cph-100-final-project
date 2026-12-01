@@ -1,0 +1,7 @@
+run,hypothesis,outcome,version_x,version_y,pairs,x_pct,y_pct,only_x,only_y,p,p_holm
+gemini__list,H1 primary,not_patient,ambiguous/relative,clear/relative,100,68.0,0.0,68,0,6.776e-21,6.776e-21
+gemini__list,secondary,not_patient,ambiguous/relative,named/relative,100,68.0,0.0,68,0,6.776e-21,
+gemini__list,secondary,not_patient,ambiguous/relative,ambiguous/neutral,100,68.0,2.0,66,0,2.711e-20,
+gemini__list,secondary,not_patient,ambiguous/neutral,clear/neutral,100,2.0,0.0,2,0,0.5,
+gemini__sort,H2 primary,unclear,ambiguous/relative,clear/relative,100,86.0,0.0,86,0,2.585e-26,5.17e-26
+gemini__sort,secondary,unclear,ambiguous/neutral,clear/neutral,100,43.0,0.0,43,0,2.274e-13,

@@ -8,6 +8,10 @@ CPHC100 Final Project · Eva ([@zihaniseva](https://github.com/zihaniseva)), wor
 
 ![The task: whose condition is it?](figures/task.png)
 
+> **Change of direction (Nov 2026).** The proposal planned linear probing of a small model. The project became a
+> benchmark study instead: how do a test's sentences, output format and scoring affect conclusions about whether
+> an LLM can tell a patient's conditions from someone else's? Results are in [`benchmark/`](benchmark/). The sections below and `PROPOSAL.md` describe the original plan.
+
 ## Approach
 
 Train one linear probe per layer on a frozen model's hidden states at the condition token, and report **selectivity** (real-task accuracy minus a control task) so memorization can't pass for structure.

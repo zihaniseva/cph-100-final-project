@@ -60,4 +60,4 @@ The MTS-Dialog files are not included. To rerun that part, download them as desc
 
 - MTS-Dialog: Ben Abacha, A., Yim, W., Fan, Y., & Lin, T. (2023). An empirical study of clinical note generation from doctor-patient encounters. *EACL*, 2291–2302. [doi](https://doi.org/10.18653/v1/2023.eacl-main.168). [Data](https://github.com/abachaa/MTS-Dialog), CC BY 4.0. Files in `benchmark/external/` contain excerpts.
 - ConText: Harkema, H., Dowling, J. N., Thornblade, T., & Chapman, W. W. (2009). *Journal of Biomedical Informatics, 42*(5), 839–851. [doi](https://doi.org/10.1016/j.jbi.2009.05.002).
-- Claude Code was used to make figures and generate synthetic data.
+- Claude Code (Anthropic) assisted with synthetic data, code, analysis, figures, literature search and documentation.
